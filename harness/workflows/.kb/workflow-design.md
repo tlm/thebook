@@ -113,9 +113,43 @@ The feature-specification definition requires current positions, numbered
 reviews and discussion rounds, and versioned artefacts. These instructions
 establish intended record-keeping, not demonstrated execution behaviour.
 No cold-resumption trial of a substantial feature work item is recorded
-here. Efficient resumption therefore remains unverified. No execution of
-the `specification-drafting` step is recorded either, including export of
-a draft to an external document editor. The workflow's use of the
-grilling skill, including the `problem-framing` step, is also untried.
+here. Efficient resumption therefore remains unverified. One execution of
+the `specification-drafting` step has been reviewed, described under
+[Specification and Technical Material](#specification-and-technical-material).
+Export of a draft to an external document editor remains untried. The
+`technical-consolidation` step and the recording of interface exposure
+that followed from that review are also untried. The workflow's use of
+the grilling skill, including the `problem-framing` step, is also untried.
 The properties above are authoring expectations, not a claim that every
 existing workflow already satisfies them.
+
+## Specification and Technical Material
+
+The feature-specification workflow produces two documents: a short
+specification of what people outside the delivering team experience and
+build against, and a supporting technical handover. The split exists
+because technical direction accumulates in the specification when it has
+no document of its own.
+
+One substantial execution prompted it. Its draft grew from about 2,500
+words to about 10,400 as settled technical rounds were written into it.
+Close to 60% of the later draft described a boundary between two parts
+delivered together. Four causes were identified:
+
+- The inclusion rule asked whether something was a contract that
+  consumers observe or depend on, not who builds against it. A well
+  defined internal interface passed.
+- Settled technical direction had no consolidated document, so the
+  specification draft became the place it was written down.
+- An interface's exposure changed during the work, from possibly external
+  to internal, and nothing recorded the change or moved the content.
+- Open issues mixed questions about behaviour with feasibility unknowns.
+
+Guidance to keep internal architecture out already existed and did not
+hold. The remedy is therefore structural: a destination for technical
+material and a recorded exposure decision, not further prohibitions.
+
+This rests on one execution of one feature. Treat the split as intended
+design, not demonstrated behaviour, until further executions show whether
+specifications stay short and handovers are useful to whoever writes the
+technical specification.

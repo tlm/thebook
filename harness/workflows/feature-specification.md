@@ -15,11 +15,12 @@ Before executing this workflow, read and follow
 ## Goal
 
 Develop a shared understanding of a feature within a product and capture
-how it will work for the product's users. The specification defines the
-feature's public-facing contract, not the internal implementation.
-Supporting artefacts may explore system-level technical strategies;
-code-level design, implementation planning, and production implementation
-remain outside this workflow.
+how it will work for the product's users. The specification describes
+what those users experience and build against, not how the feature is
+built. Technical material the work produces is consolidated in a
+supporting technical handover for later technical specification. Design
+at the level of code, implementation planning, and production
+implementation remain outside this workflow.
 
 ## Approach
 
@@ -35,6 +36,9 @@ remain outside this workflow.
   silently turning assumptions into requirements.
 - Refine a lightweight specification with the user as decisions become
   clear. Keep research out unless it is needed to understand the contract.
+- Keep the specification short and readable by anyone who knows the
+  product. Give technical material its own document, the technical
+  handover, so it does not accumulate in the specification.
 
 ## Grilling
 
@@ -89,6 +93,15 @@ agreement as approval of newly introduced behaviour.
 alongside these activities as public boundaries emerge. It records their
 semantics, compatibility, security expectations, and operating limits;
 it is not an exhaustive prerequisite to starting research or exploration.
+It also records each interface's exposure: whether anyone outside the
+team delivering the feature builds against it. Exposure decides whether
+an interface belongs in the specification or the technical handover.
+
+[Technical Consolidation](#technical-consolidation) composes the
+technical handover from the current technical direction, so that
+direction has a document of its own. It may begin once a candidate
+direction exists and is revisited as that direction changes.
+Consolidation records direction; it does not decide it.
 
 [Specification Drafting](#specification-drafting) composes the
 specification document from the current agreed direction of the other
@@ -430,6 +443,24 @@ implementation decisions.
   exposed to an identified consumer. Include configuration, protocols,
   events, and persisted formats where they form consumer-facing contracts;
   do not inventory every internal call or implementation detail.
+- Establish each interface's exposure: who builds against it within this
+  specification's scope. It is external when someone outside the team
+  delivering the feature does, and internal when only that team does. A
+  boundary between parts delivered together is internal, however
+  carefully it is designed or versioned, and even when it is expected to
+  open to others later. Exposure is a product decision: settle it with
+  the user rather than inferring it from how well defined the interface
+  is, and record it as undecided until then.
+- Treat external interfaces as contracts for the specification. Keep
+  internal interfaces in the inventory, marked internal, so their
+  exposure stays visible. Their design is technical direction owned by
+  [Technical Strategy Exploration](#technical-strategy-exploration) and
+  composed into the handover by
+  [Technical Consolidation](#technical-consolidation).
+- When an interface's exposure changes, record the decision and identify
+  the specification draft sections and handover sections that depend on
+  it, so [Specification Drafting](#specification-drafting) and Technical
+  Consolidation can move the material between the two documents.
 - Examine existing product-family patterns before designing extensions or
   new interfaces. Reuse suitable terminology, syntax, configuration shapes,
   defaults, output conventions, and interaction patterns so consumers can
@@ -487,6 +518,9 @@ implementation decisions.
     metadata. State when the origin cannot be established.
   - Scope status: proposed for inclusion, confirmed in scope, excluded, or
     superseded, with the reason and supporting decision reference.
+  - Exposure: external, internal, or undecided within this
+    specification's scope, who builds against the interface, and the
+    supporting decision reference.
   - Contract status, a link to its current definition or authoritative
     reference, supporting UX and technical artefacts, dependencies, and
     open questions or coverage gaps.
@@ -519,9 +553,11 @@ implementation decisions.
 
 **Outcome:** a versioned inventory and linked public contracts covering
 consumer semantics, product consistency, compatibility, security, and
-operating limits, with proposed and agreed behaviour distinguished and
-remaining gaps explicit. These contracts support specification drafting;
-they do not imply implementation or technical verification is complete.
+operating limits, with each interface's exposure recorded, proposed and
+agreed behaviour distinguished, and remaining gaps explicit. External
+contracts support specification drafting and internal interfaces support
+technical consolidation; neither implies implementation or technical
+verification is complete.
 
 ### UX Exploration
 
@@ -734,6 +770,10 @@ obligations, and unresolved feasibility questions explicit.
   with `technical-strategy-exploration` as the step component. Preserve
   earlier versions, link revisions from their round entries, and identify
   what they supersede. Attempt numbers are independent of round numbers.
+- When direction settles or changes, identify it for
+  [Technical Consolidation](#technical-consolidation) with a link to the
+  round. Do not use the specification draft as the place where technical
+  direction is written down.
 
 **Outcome:** one or more user-discussed, evidence-informed technical
 strategies, linked to the candidate UX, with trade-offs, obligations,
@@ -741,6 +781,83 @@ assumptions, and outstanding questions explicit. The record supports
 continued research and UX refinement; it is not a detailed implementation
 plan or a declaration that unresolved feasibility or security concerns
 have been resolved.
+
+### Technical Consolidation
+
+**Name:** `technical-consolidation`
+
+**Purpose:** compose the technical direction, internal interfaces, and
+open technical questions the work has produced into a technical handover
+that supports the specification and can be carried into later technical
+specification.
+
+**Instructions:**
+
+- Begin once a candidate technical direction exists. An early handover
+  gives settled direction somewhere to land; it does not require every
+  strategy question to be answered. Revisit it as direction settles or
+  changes.
+- Start with this section's current position and the current handover.
+  Then read the current positions of
+  [Technical Strategy Exploration](#technical-strategy-exploration) and
+  [Interface Contract Definition](#interface-contract-definition), and the
+  current specification draft. Load linked strategy artefacts, contract
+  definitions, and earlier rounds only for the content being composed or a
+  question being resolved.
+- Read and follow the
+  [Technical Handover Guide](../documents/technical-handover.md). Use its
+  structure, editorial standard, and completion review.
+- Compose from what the responsible steps have recorded: strategies from
+  Technical Strategy Exploration, interfaces marked internal in the
+  contract inventory, and material routed from
+  [Specification Drafting](#specification-drafting). Preserve the standing
+  of each statement: agreed, candidate, or assumed, and tested or
+  untested.
+- Do not introduce or settle technical direction during composition, and
+  do not introduce behaviour the specification owns. Return gaps,
+  conflicts, and undecided choices to the responsible step, linking the
+  affected handover version.
+- Identify open technical questions that put behaviour in the
+  specification at risk. Return them to Specification Drafting to raise
+  as open issues, stated as the behaviour affected.
+- When an interface's exposure changes, move its material between the
+  handover and the specification draft rather than leaving it where it
+  was first written. Record what moved and why.
+- Write each handover as a working file using the shared naming
+  convention, with `technical-consolidation` as the step component, such
+  as `technical-consolidation-team-invitations-001.md`. Write revisions to
+  new attempts, preserving earlier versions, and identify what each
+  supersedes.
+- State which specification draft version the handover reflects. When
+  that draft or the technical direction changes, identify the handover
+  sections that depend on the change and mark the current handover as
+  needing revision until reconciled.
+- Consider delegating composition when its inputs can be bounded. Supply
+  the guide, the current inputs to use, the allocated output path or
+  return instructions, and the instruction not to introduce direction or
+  behaviour. Review the result against the guide's completion review.
+- In the workflow record's `technical-consolidation` section, record the
+  strategy rounds, contract reviews, and specification draft version used,
+  and a link to the handover produced. Identify the current version and
+  retain links to earlier versions. Record the completion review outcome,
+  sections needing revision, questions returned to other steps, and the
+  next action.
+- The handover states current direction. It does not replace the
+  `technical-strategy-exploration` current position, which remains the
+  live state of that step.
+- The handover has no document status and is not approved. Offer it to
+  the user for review when it changes materially, and treat their
+  corrections as direction for the responsible step.
+- If the work produced no technical material beyond what the
+  specification states, record that outcome without creating an empty
+  handover.
+
+**Outcome:** a versioned technical handover following the guide, linked
+to the specification draft and technical direction it reflects, with the
+standing of its statements explicit and open technical questions
+identified, or a record that none was needed. It supports the
+specification and later technical specification; it does not authorise
+implementation or imply that feasibility is established.
 
 ### Specification Drafting
 
@@ -773,9 +890,17 @@ are ready to export it.
   authors, and reviewers, through grilling. Mark unknown values `TBD`; do
   not invent them.
 - Compose the body from agreed direction. Draw examples from current UX
-  proposals and semantics from current contracts. Include system-level
-  mechanisms only where consumers observe or depend on them; keep other
-  strategy detail in its own artefacts.
+  proposals and semantics from contracts whose exposure is recorded as
+  external. Apply the guide's test for what the specification covers to
+  every contract, interface, and mechanism.
+- Compose an interface into the specification only once its exposure is
+  recorded as external. While exposure is undecided, raise it as an open
+  issue and keep the interface's definition in its own artefacts.
+- Do not use the draft as the place where technical direction is written
+  down. Route internal interfaces, mechanisms, and feasibility evidence
+  to [Technical Consolidation](#technical-consolidation), linking the
+  affected draft version, rather than dropping them or keeping them in
+  the draft.
 - When the user has not settled between viable alternatives, present them
   in the draft as options, following the guide, so the draft can support
   discussion. Draw options from the alternatives preserved by the
@@ -787,6 +912,11 @@ are ready to export it.
   responsible step, linking the affected draft version. That step owns
   the discussion and resulting direction, including choices between
   options.
+- Raise a technical or feasibility unknown as an open issue only when it
+  puts behaviour in the draft at risk, stated as the behaviour affected.
+  Its detail stays with
+  [Technical Strategy Exploration](#technical-strategy-exploration) and
+  the handover.
 - Write each draft as a working file using the shared naming convention,
   with `specification-drafting` as the step component, such as
   `specification-drafting-team-invitations-001.md`. Write revisions to new
@@ -795,10 +925,10 @@ are ready to export it.
   explain material changes. Treat feedback that changes behaviour as user
   direction for the responsible step, record it there, and reflect the
   outcome in the next draft.
-- When upstream direction, contracts, or strategies change, identify which
-  draft sections depend on them and mark the current draft as needing
-  revision until reconciled. Earlier review of a draft does not approve
-  behaviour introduced later.
+- When upstream direction, contracts, exposure, or strategies change,
+  identify which draft sections depend on them and mark the current draft
+  as needing revision until reconciled. Earlier review of a draft does not
+  approve behaviour introduced later.
 - Consider delegating composition of a draft when its inputs can be
   bounded. Supply the guide, the current inputs to use, any user template,
   the allocated output path or return instructions, and the instruction
@@ -847,17 +977,25 @@ A concise specification document produced by
 - The proposed solution and its scope.
 - User journeys and examples showing the public-facing behaviour.
 - Requirements on users and guarantees the product provides.
-- Public interface contracts, including relevant existing-contract
-  compatibility, product-family consistency, operating limits, supported
+- Interface contracts that people outside the delivering team build
+  against, including compatibility with relevant existing contracts,
+  consistency with the product family, operating limits, supported
   failure and recovery behaviour, and security expectations.
 - Any unresolved questions that prevent agreement on that behaviour.
 
-Use only the structure and detail the feature needs. Keep supporting
-system-level technical strategies in separate artefacts rather than
-embedding internal architecture in the specification. Implementation
-plans and code-level design remain outside this workflow. User-visible
-technical details belong in the specification when part of the contract.
+Use only the structure and detail the feature needs. Technical detail
+belongs in the specification only when people outside the delivering team
+build against it.
 
 The specification is written in Markdown for the user to export to their
 own document system once satisfied. Distinguish agreed behaviour from open
 questions, and do not proceed to implementation as part of this workflow.
+
+When the work produced technical material, the workflow also produces a
+supporting technical handover, composed by
+[Technical Consolidation](#technical-consolidation) following the
+[Technical Handover Guide](../documents/technical-handover.md). It
+carries the technical direction, internal interfaces, and open technical
+questions for later technical specification. It is not a specification
+and is not approved. Implementation plans and design at the level of code
+remain outside this workflow.
