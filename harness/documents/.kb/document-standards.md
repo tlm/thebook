@@ -90,3 +90,22 @@ and people. User-supplied templates and examples take precedence for a
 particular specification. The
 [Specification Drafting step](../../workflows/feature-specification.md#specification-drafting)
 invokes the guide and manages draft versions and review status.
+
+## Technical Handover
+
+The [Technical Handover Guide](../technical-handover.md) defines the
+standard for consolidating the technical material a specification leaves
+out: technical direction, internal interfaces, obligations, alternatives
+set aside, and open technical questions. Its reader later writes a
+technical specification with the feature specification in hand.
+
+The handover supports a specification and is not one. It has no metadata,
+status, or approval. It stays in the work item, so unlike a specification
+it may link to work item records and working files.
+
+The dependency runs one way. The handover guide links to the
+specification guide's content test; the specification guide does not
+mention the handover. Keep it that way so the specification standard
+remains usable without a handover. The
+[Technical Consolidation step](../../workflows/feature-specification.md#technical-consolidation)
+invokes the guide and manages handover versions.
