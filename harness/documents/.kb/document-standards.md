@@ -70,10 +70,20 @@ information, and changelog. Drafts are written in Markdown for users to
 export to their own document system, so the guide favours constructs that
 convert cleanly over exact source formatting.
 
+The guide limits the specification to what people outside the delivering
+team experience or build against within its scope. Technical precision
+does not exclude content; who builds against it does. An exit status that
+others script against belongs in the specification, while an internal
+boundary stays out even when it is designed and versioned like a public
+contract. The earlier wording, "where consumers observe or depend on
+them", admitted such boundaries. The guide does not say where excluded
+material goes; the invoking workflow routes it.
+
 A draft may present unsettled approaches as labelled options, each tied to
 an open issue, so it can serve as a discussion piece before approval.
 Approval still requires every open issue, including each option choice,
-to be resolved.
+to be resolved. Open issues concern behaviour; a technical unknown appears
+only as the behaviour it puts at risk.
 
 Keep the guide free of organisation-specific identifiers, internal links,
 and people. User-supplied templates and examples take precedence for a

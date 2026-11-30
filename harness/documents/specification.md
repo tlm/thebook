@@ -2,14 +2,37 @@
 
 ## Purpose and Audience
 
-Produce a concise feature specification that reviewers can approve and
-implementers can build from. Readers are expected to know the product and
-its surrounding context. The specification is not a whitepaper, a research
-report, or an implementation plan.
+Produce a short feature specification that any reader who knows the
+product can follow and reviewers can approve. Readers are expected to know
+the product and its surrounding context, but not to be engineers working
+on the feature. The specification is not a whitepaper, a research report,
+a technical design, or an implementation plan.
 
-The specification defines the feature's public-facing behaviour and
-contract. It must stand alone when exported from the work item: a reader
-must not need the workflow record or working files to understand it.
+The specification describes the feature as the people using it experience
+it: what they do, what they see, and the contracts they build against. It
+must stand alone when exported from the work item: a reader must not need
+the workflow record or working files to understand it.
+
+## What the Specification Covers
+
+The specification covers what people outside the team delivering the
+feature experience or build against, within the scope of this
+specification. This guide calls those people consumers. Apply this test to
+each contract, interface, and mechanism before including it:
+
+- Include it when someone outside the delivering team uses it, sees it,
+  or writes code, configuration, or scripts that rely on it. Commands,
+  configuration, output, exit statuses, and stable formats they rely on
+  are part of their experience, however technical.
+- Leave it out when only the delivering team builds against it. A
+  boundary between parts delivered together is internal, however
+  carefully it is designed or versioned, and even when it is expected to
+  open to others later.
+- Decide by who builds against it within this specification's scope, not
+  by how well defined it is or whether its effects could be observed.
+
+Content left out is not discarded. Return it to the invoking workflow,
+which decides where technical material is kept.
 
 ## Document Format
 
@@ -86,7 +109,7 @@ when the motivation is obvious.
 ### Specification
 
 Required. Describe the issue and the proposed behaviour in enough detail
-to review and implement the feature's contract.
+for reviewers to agree what consumers will experience and build against.
 
 - Open with a short overview of how the section is organised and the scope
   of this iteration. State first-pass limitations, deferred support, and
@@ -99,20 +122,25 @@ to review and implement the feature's contract.
   briefly and call out what is new in it, such as a new field or command.
 - Describe behaviour as named cases with observable outcomes. For each
   case, state the condition, what the consumer observes, such as output,
-  exit status, or state, and who decides how to handle it. Cover important
-  failure and recovery cases, not only the happy path.
-- Include public interface contracts: inputs, defaults, outputs, stable
-  machine-consumable formats, compatibility with existing contracts,
-  operating limits, and security expectations.
-- Describe mechanisms only where consumers observe or depend on them, such
-  as an environment variable, socket path, or file format. Keep internal
-  architecture, code structure, and implementation tasks out.
+  exit status, or state, and who decides how to handle it. Do not describe
+  a case by the response of an internal interface or component. Cover
+  important failure and recovery cases, not only the happy path.
+- Include the contracts consumers build against: inputs, defaults,
+  outputs, stable machine-consumable formats, compatibility with existing
+  contracts, operating limits, and security expectations.
+- Describe a mechanism only when consumers build against it, such as an
+  environment variable, socket path, or file format they rely on. Keep
+  internal interfaces, architecture, code structure, and implementation
+  tasks out.
 - Distinguish guarantees, explicit non-guarantees, and deferred behaviour.
 - When an approach has not been settled, present the viable candidates as
   options so the draft can serve as a discussion piece. See
   [Unsettled Approaches](#unsettled-approaches).
 - End with an `Open Issues` subsection when questions remain. State each
   issue and why it matters, including each choice between options. Open
+  issues concern the behaviour the specification describes. Raise a
+  technical or feasibility unknown only when it puts that behaviour at
+  risk, stated as the behaviour affected, and keep its detail out. Open
   issues must be resolved before approval. Omit the subsection once none
   remain.
 
@@ -198,22 +226,25 @@ Required. Record the document's progress in a table:
 Before presenting a draft for user review, check:
 
 - Does the abstract accurately summarise the body?
-- Can a reader who knows the product understand the specification without
-  opening the work item?
+- Can a reader who knows the product, but is not an engineer working on
+  the feature, understand the specification without opening the work item?
 - Reading from the top, is each introduced term explained where it first
   appears, and does each sentence still say what happens without its
   reference to another section?
 - Does every behaviour stated in the body trace to agreed direction, with
   no new behaviour introduced during composition?
 - Are important failure and recovery cases covered with observable
-  outcomes?
+  outcomes, each described by what the consumer observes and not by the
+  response of an internal interface?
 - Are public contracts, compatibility, limits, and security expectations
   explicit where consumers depend on them?
 - Are guarantees, non-guarantees, deferred work, and open issues clearly
   distinguished?
 - Are options clearly labelled, compared fairly at similar depth, and each
   linked to an open issue for the decision?
-- Is internal implementation detail excluded unless consumers depend on it?
+- Does someone outside the delivering team build against every contract,
+  interface, and mechanism described, within this specification's scope?
+- Does every open issue concern behaviour the specification describes?
 - Are metadata values supplied by the user or marked `TBD`?
 - Will the Markdown convert cleanly: no raw HTML, work-item links, or
   unrendered diagrams presented as final?
