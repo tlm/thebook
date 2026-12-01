@@ -109,6 +109,11 @@ steps. It may begin with an early draft once a candidate direction exists
 and is revisited as that direction changes. Drafting records behaviour;
 it does not decide it.
 
+[Specification Release](#specification-release) places the
+specification the user has declared ready, and the technical handover
+that matches it, at fixed locations in the work item. It runs again
+each time a later draft is declared ready.
+
 ### Problem Framing
 
 **Name:** `problem-framing`
@@ -967,6 +972,45 @@ as options, open issues explicit, and the user's review status recorded.
 Agreement on a draft does not authorise implementation or imply technical
 verification is complete.
 
+### Specification Release
+
+**Name:** `specification-release`
+
+**Purpose:** place the approved specification and its matching technical
+handover at fixed locations in the work item, so people and later
+workflows find the current approved documents without reading the
+workflow record.
+
+**Instructions:**
+
+- Begin when the user has declared a specification draft ready in
+  [Specification Drafting](#specification-drafting). Do not release a
+  draft the user has not declared ready.
+- Check that the current technical handover states that it reflects
+  that draft and is not marked as needing revision. If it does not,
+  return to [Technical Consolidation](#technical-consolidation) before
+  releasing. When the work produced no handover, release the
+  specification alone.
+- Copy the draft to `specification.md` at the root of the work item, and
+  the handover to `technical-handover.md` beside it. Replace earlier
+  released copies; the numbered working files keep every version.
+- Copy the specification unchanged. In the handover, correct relative
+  links so they resolve from its new location, and change nothing else.
+- Do not edit released copies. Make a change as a new draft in the
+  responsible step, then release again once the user declares it ready.
+- In the workflow record's `specification-release` section, keep a
+  `Current position` naming the released draft and handover versions,
+  and append an entry for each release with its date, the versions
+  released, and what it replaced.
+- List the released documents in `workflow.log` as the workflow
+  operating context requires.
+- Releasing places files in the work item only. Sending a document to
+  an external document system remains as Specification Drafting states.
+
+**Outcome:** the approved specification and its matching technical
+handover at fixed locations in the work item, with the workflow record
+identifying the versions they came from.
+
 ## Output
 
 A concise specification document produced by
@@ -999,3 +1043,9 @@ carries the technical direction, internal interfaces, and open technical
 questions for later technical specification. It is not a specification
 and is not approved. Implementation plans and design at the level of code
 remain outside this workflow.
+
+Once the user declares the specification ready,
+[Specification Release](#specification-release) places it at
+`specification.md` and its matching handover at `technical-handover.md`
+in the work item, where people and later workflows find the current
+approved documents.

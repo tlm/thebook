@@ -113,8 +113,10 @@ and where the plan will be published.
 
 **Instructions:**
 
-- Identify the agreed description of the work and its version. When it is
-  a specification, confirm with the user that it is approved.
+- Identify the agreed description of the work and its version. Look
+  first at the released documents listed in the work item's
+  `workflow.log`. When it is a specification, confirm with the user that
+  it is approved.
 - Identify the technical document that accompanies it, such as a
   technical handover, and its version. Read both as inputs.
 - Select the work item that holds the input, or create one following the
@@ -297,6 +299,9 @@ the user until they agree it.
   breakdown, or dependencies as direction for the responsible step.
 - Only the user declares the plan agreed. Record the agreed version.
   Agreement does not authorise publication or the work.
+- Release the agreed plan to `delivery-plan.md` at the root of the work
+  item, following the workflow operating context. Release again when
+  the user agrees a later draft.
 - Maintain the workflow record's `plan-drafting` section with a
   `Current position` subheading and numbered `Review` entries.
 
