@@ -125,6 +125,22 @@ for locality, but remain distinct by role. The document-standards knowledge
 in `harness/documents/.kb/` follows the repository-root convention; it does
 not maintain a separate convention copy.
 
+## Tracker Guidance
+
+`trackers/` holds guidance for particular planning tools, one file for
+each tool, such as `trackers/jira.md`. A file records a default mapping
+from plan items to the tool, what to settle for each project, and
+cautions.
+
+A tool's file is reached from the workflow step that publishes to it,
+which lists the files available. It is not routed from `HARNESS.md`, in
+the same way that skills used only within a workflow are listed in
+their step.
+
+What a project settles, such as its own mapping, stays with the project
+under §5: in its knowledge base, or otherwise in the workflow record. Do
+not record one project's settings in a tool's file.
+
 ## Loading Paths
 
 A coordinating agent reaches guidance through `HARNESS.md`. A subagent
