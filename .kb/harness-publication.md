@@ -120,8 +120,8 @@ The page asks agents to read the full text of any document they load,
 because some fetch tools return a summary of a page and the agent cannot
 tell what was lost. The wording concerns how a document is read, not
 which documents are loaded; selection stays with the loading convention
-in `HARNESS.md`. Whether the request survives when the root page is
-itself fetched through such a tool is untested.
+in `HARNESS.md`. A tool that summarises the root page can drop the
+request along with the rest.
 
 Comparing identifiers detects a different bundle. A matching identifier
 does not imply that an agent has loaded every module applicable to a new

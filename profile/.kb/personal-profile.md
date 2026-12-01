@@ -89,8 +89,8 @@ The profile loads the harness from the published root page,
 `https://tlm.github.io/thebook/`, which names the entry point. Keep the
 trailing slash; without it the site answers with a redirect.
 
-Loading from the URL is a trial. A local copy of the harness installed by
-Nix was considered and set aside until the trial shows a need for it.
+The harness is loaded from the URL, not from a local copy installed by
+Nix. This keeps what a machine installs to a single file.
 
 The profile and the harness can be at different revisions. The profile is
 pinned by the lock of the flake that installs it, while the harness is
