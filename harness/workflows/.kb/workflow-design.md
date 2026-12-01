@@ -131,3 +131,18 @@ delivered together. Four causes were identified:
 Guidance to keep internal architecture out already existed and did not
 hold. The remedy is therefore structural: a destination for technical
 material and a recorded exposure decision, not further prohibitions.
+
+## Delivery Planning
+
+Three choices in the delivery-planning workflow are deliberate:
+
+- It has no research loop. A technical gap becomes an investigation task
+  and a specification gap a specification change task, so a plan can be
+  agreed and published while some items state unknown effort. Planning
+  does not solve what the work itself will resolve.
+- After publication the planning tool is the current state of the plan.
+  People edit the tool directly, so the plan document is not kept in
+  step with it and remains the record of what was agreed.
+- Published items do not point to the work item that holds their
+  context. The planning tool is outside the harness, and the workflow
+  does not try to bridge the two.

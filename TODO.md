@@ -89,3 +89,5 @@
 - [ ] Trial the feature specification workflow's technical consolidation
   step, its recording of interface exposure, and its use of the grilling
   skill.
+- [ ] Trial the delivery planning workflow, including publication to
+  Jira.

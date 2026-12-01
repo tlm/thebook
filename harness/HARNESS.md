@@ -72,6 +72,13 @@ instructions within the task's scope and the applicable harness guidance.
   implementation planning.
 - **Read policy:** Conditional.
 
+### [Delivery planning](workflows/delivery-planning.md)
+
+- **Applies to:** arranging agreed work, such as an approved feature
+  specification, into a definition of done and a breakdown of epics,
+  stories, and tasks, before the work is performed.
+- **Read policy:** Conditional.
+
 ## Skills
 
 Skills are bounded instructions for a specific task. Each is a `SKILL.md`
