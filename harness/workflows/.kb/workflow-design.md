@@ -87,9 +87,8 @@ decision, evidence, or delivery need. Avoid mandatory empty artefacts,
 duplicate summaries, and bookkeeping that outweighs the work itself.
 
 Evaluate context cost as well as recoverability. Test important workflow
-properties through representative executions, and distinguish intended
-design from demonstrated behaviour. Record limitations rather than adding
-rules solely because one execution failed to follow existing guidance.
+properties through representative executions. Do not add rules solely
+because one execution failed to follow existing guidance.
 
 
 # Concepts
@@ -106,22 +105,6 @@ Assess what it had to load as well as the correctness of its answer.
 Reconstructing the entire history demonstrates recoverability, not efficient
 resumption. Self-reported reading is not an independent execution trace.
 A small successful trial is evidence, not proof of general reliability.
-
-## Current Validation Status
-
-The feature-specification definition requires current positions, numbered
-reviews and discussion rounds, and versioned artefacts. These instructions
-establish intended record-keeping, not demonstrated execution behaviour.
-No cold-resumption trial of a substantial feature work item is recorded
-here. Efficient resumption therefore remains unverified. One execution of
-the `specification-drafting` step has been reviewed, described under
-[Specification and Technical Material](#specification-and-technical-material).
-Export of a draft to an external document editor remains untried. The
-`technical-consolidation` step and the recording of interface exposure
-that followed from that review are also untried. The workflow's use of
-the grilling skill, including the `problem-framing` step, is also untried.
-The properties above are authoring expectations, not a claim that every
-existing workflow already satisfies them.
 
 ## Specification and Technical Material
 
@@ -148,8 +131,3 @@ delivered together. Four causes were identified:
 Guidance to keep internal architecture out already existed and did not
 hold. The remedy is therefore structural: a destination for technical
 material and a recorded exposure decision, not further prohibitions.
-
-This rests on one execution of one feature. Treat the split as intended
-design, not demonstrated behaviour, until further executions show whether
-specifications stay short and handovers are useful to whoever writes the
-technical specification.

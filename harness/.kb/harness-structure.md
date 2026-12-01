@@ -94,6 +94,18 @@ harness cannot tell which user or machine has loaded it. Grants that
 depend on either, such as fetching a missing program on a personal
 machine, belong in the user's or host's instructions.
 
+## §7 - Standing Statements
+
+Write consumer guidance as standing instruction. Do not state whether
+guidance is tested, proven, provisional, or a starting view. A consuming
+agent cannot act on such a claim, and it turns false without anyone
+changing it. If guidance is not fit to state plainly, leave it out.
+
+The same applies to contributor knowledge. Record decisions and their
+reasons, not what has or has not been tried. Track work still to be
+tried in the repository's `TODO.md`, where finishing it removes the
+entry.
+
 
 # Concepts
 

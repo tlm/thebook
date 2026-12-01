@@ -82,3 +82,10 @@
 - [ ] Check the Fusion guidance against the tools the built-in Fusion MCP
   server actually provides, particularly inspection, undo, interference
   checks, and screenshots.
+- [ ] Trial resuming a substantial feature specification work item from
+  cold, and assess what the agent had to load as well as its answer.
+- [ ] Trial exporting a specification draft to an external document
+  editor.
+- [ ] Trial the feature specification workflow's technical consolidation
+  step, its recording of interface exposure, and its use of the grilling
+  skill.
