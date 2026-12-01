@@ -109,3 +109,21 @@ mention the handover. Keep it that way so the specification standard
 remains usable without a handover. The
 [Technical Consolidation step](../../workflows/feature-specification.md#technical-consolidation)
 invokes the guide and manages handover versions.
+
+## Delivery Plan
+
+The [Delivery Plan Guide](../delivery-plan.md) defines the standard for
+the plan that arranges agreed work: plan items at up to three levels,
+what each item states, the document's structure, and its completion
+review. It is the authority for rules about plan items; the workflow
+links to it and does not restate them.
+
+Like the handover, the plan stays in the work item and may link to its
+records. Once its items are published to a planning tool, that tool
+holds the current state and the plan remains the record of what was
+agreed.
+
+The guide names no planning tool. Guidance for a particular tool lives
+in `trackers/`. The
+[Plan Drafting step](../../workflows/delivery-planning.md#plan-drafting)
+invokes the guide and manages plan versions and agreement.
