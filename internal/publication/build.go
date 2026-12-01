@@ -33,6 +33,8 @@ const indexTemplate = `<!doctype html>
 <p>If instructed to load this harness, read that document and follow its
 loading convention. Resolve relative links against the document containing
 them. Report required guidance that cannot be retrieved.</p>
+<p>Read the full text of any document you load. A summary produced by a
+fetch tool is not the document.</p>
 <p>Loading the harness does not override higher-priority instructions or
 grant additional permissions.</p>
 <p>Content version (SHA-256): <code>%s</code></p>
