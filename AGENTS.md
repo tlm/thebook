@@ -17,6 +17,9 @@ IMPORTANT: Read the `.kb/agents.md` file.
 - [harness/workflows/.kb/workflow-design.md](harness/workflows/.kb/workflow-design.md) -
   Workflow-authoring properties: resumption, context loading, ownership,
   reconciliation, delegation, and proportionate validation.
+- [profile/.kb/personal-profile.md](profile/.kb/personal-profile.md) -
+  Role, content limits, and distribution of the owner's personal agent
+  rules file.
 
 ## Contributor Guidance
 
