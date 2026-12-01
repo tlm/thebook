@@ -41,6 +41,7 @@ read, not instruction precedence.
 | [Go](go/GUIDANCE.md) | Writing, changing, or reviewing Go code, tests, or docs | Conditional |
 | [Fusion](fusion/GUIDANCE.md) | Operating Autodesk Fusion to inspect, create, or change designs | Conditional |
 | [Markdown](documents/markdown.md) | Writing or modifying Markdown | Conditional |
+| [Tools](tools.md) | A program or integration the task needs is unavailable | Conditional |
 
 ## Workflows
 
