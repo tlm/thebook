@@ -87,6 +87,27 @@ workflow defines the record's contents, including its execution context
 and progress, and may link to further artefacts. If an existing entry's
 record is missing, report it rather than silently replacing lost context.
 
+### Released Documents
+
+A workflow may place a finished document at the work-item root under a
+fixed name its definition states, such as `specification.md`. A released
+document is a copy of a working file. It is replaced when a later
+version is released, and the working files keep every version.
+
+List released documents in `workflow.log` under a `Documents` heading,
+each with a relative link and the name of the workflow that released
+it. For example:
+
+```markdown
+# Documents
+
+- [specification.md](specification.md) - feature-specification
+```
+
+Read this list to find a work item's finished documents. The releasing
+workflow's record identifies the version each came from. Do not edit a
+released document; change it through the workflow that released it.
+
 ## Workflow Steps
 
 A step is a named activity within a workflow with a specific purpose and
