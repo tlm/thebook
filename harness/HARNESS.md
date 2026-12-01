@@ -91,3 +91,10 @@ An index entry alone does not activate a skill.
   you reach a shared understanding, when the user asks to be grilled or to
   stress-test their thinking, or a skill or workflow step directs it.
 - **Read policy:** Conditional.
+
+### [Harness feedback](skills/harness-feedback/SKILL.md)
+
+- **Applies to:** reporting a problem with, or an improvement to, this
+  harness to its maintainers, when the user asks to give feedback on
+  harness guidance, a workflow, or a skill.
+- **Read policy:** Conditional.
