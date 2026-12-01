@@ -86,6 +86,14 @@ consumer's own context and rely on precedence. If removing a consumer
 would require editing a shared module, the module knows too much. Add
 extension points only when a consumer needs them.
 
+## §6 - Permission Grants
+
+Consumer guidance may describe an action that needs permission and the
+condition for taking it, but must not grant that permission. A published
+harness cannot tell which user or machine has loaded it. Grants that
+depend on either, such as fetching a missing program on a personal
+machine, belong in the user's or host's instructions.
+
 
 # Concepts
 
