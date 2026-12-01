@@ -7,6 +7,8 @@ IMPORTANT: Read the `.kb/agents.md` file.
 - [.kb/harness-publication.md](.kb/harness-publication.md) - Publication
   exclusions, build commands, link validation, section publication, and
   content versioning.
+- [.kb/issue-labels.md](.kb/issue-labels.md) - Meaning of the issue
+  tracker labels and who may apply each.
 - [harness/.kb/harness-structure.md](harness/.kb/harness-structure.md) -
   Consumer and contributor boundaries, entry-point roles, and publication.
 - [harness/documents/.kb/document-standards.md](harness/documents/.kb/document-standards.md) -
