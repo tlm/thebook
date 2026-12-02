@@ -49,6 +49,13 @@ Give every task as well:
 State done criteria at each level for that level only. Do not repeat a
 parent's criteria on its children or a child's on its parent.
 
+Write each done criterion as an end state that someone can observe, and
+name its subject in full: "team invitations have been released", not
+"the feature has been released". A criterion is judged from the item
+alone, often in a planning tool apart from the inputs. Do not point
+into the inputs with a section, a number, or an identifier, such as
+"open issue 4 is closed". State what must be true instead.
+
 An investigation task states the question, what depends on the answer,
 and is done when a recommendation is written and agreed. A specification
 change task states the behaviour that is missing or wrong and is done
@@ -101,8 +108,9 @@ record for current status.
 
 - Write in direct, neutral, professional Australian English.
 - Write each item for a reader who has not seen the planning discussion.
-- Keep items short. Name the document and section that holds the depth
-  instead of restating it.
+- Keep items short. In **Known**, name the document and section that
+  holds the depth instead of restating it. Done criteria do not point to
+  the inputs.
 - Use the inputs' terms for anything the inputs name.
 - Do not decide behaviour or design the work. State what is unknown as
   unknown; do not guess effort to fill a field.
@@ -119,6 +127,8 @@ Before presenting a plan, check:
   epic's done criteria?
 - Are each level's done criteria met by its own work together with its
   children being done, with none repeated across levels?
+- Can each done criterion be judged from its item alone, with its
+  subject named in full?
 - Does every gap found have a task, with the items that depend on it
   marked as blocked?
 - Is each task small enough to be one manageable piece?

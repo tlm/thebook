@@ -123,6 +123,11 @@ records. Once its items are published to a planning tool, that tool
 holds the current state and the plan remains the record of what was
 agreed.
 
+Done criteria are the one part of an item that does not point to the
+inputs. Published items are read in a planning tool apart from the
+inputs, and a criterion that cites a section or a number cannot be
+judged there. Pointers to the inputs belong in **Known**.
+
 The guide names no planning tool. Guidance for a particular tool lives
 in `trackers/`. The
 [Plan Drafting step](../../workflows/delivery-planning.md#plan-drafting)
