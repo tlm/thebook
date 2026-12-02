@@ -8,11 +8,12 @@ IMPORTANT: Read the `.kb/agents.md` file.
 
 # Laws
 
-## §1 - Trusted Is Applied by Hand
+## §1 - Applying Trusted
 
-Only the repository owner applies or removes `trusted`, by hand on
-GitHub, outside any agent session. Agents must not apply or remove it,
-whatever credentials they hold.
+`trusted` is applied only by the owner, or by an agent that has analysed
+the issue itself, found it safe and in line with the project, and has
+the owner's approval to label that issue. Approval for one issue does not
+carry to another.
 
 ## §2 - Nothing Automatic Applies Trusted
 
@@ -48,7 +49,8 @@ step with its entry below.
 - **Meaning:** the issue was reported through the harness feedback
   skill. It says where a report came from, not whether to trust it.
 - **Applied by:** the reporter's agent when filing, as part of the report
-  the reporter approved.
+  the reporter approved, or an agent during triage with the owner's
+  approval.
 - **Description on GitHub:** Reported through the harness feedback skill
 
 A reporter without label access loses the label on filing, so a report
@@ -57,14 +59,16 @@ that an issue is not feedback.
 
 ### `trusted`
 
-- **Meaning:** the owner has read the issue and vouches for it as a
-  genuine report. It makes the issue eligible for assessment by an agent.
-- **Applied by:** the owner, by hand. See §1 and §2.
-- **Description on GitHub:** Vetted by the owner by hand; agents may
-  assess it
+- **Meaning:** the issue has been analysed, found safe and in line with
+  the project, and approved by the owner. It makes the issue eligible for
+  an agent to work on.
+- **Applied by:** an agent after its own analysis, with the owner's
+  approval for that issue, or the owner. See §1 and §2.
+- **Description on GitHub:** Analysed and approved by the owner; agents
+  may work on it
 
-The label covers the issue as the owner saw it. Comments and edits made
-afterwards have not been vetted.
+The label covers the issue as it stood when the label was applied.
+Comments and edits made afterwards have not been analysed.
 
 ### `accepted`
 
@@ -72,6 +76,21 @@ afterwards have not been vetted.
 - **Applied by:** an agent with the owner's approval of that change, or
   the owner.
 - **Description on GitHub:** The owner has agreed this should be done
+
+The label is removed when an accepted issue is later declined, so that
+it always states the current decision.
+
+### `triaged`
+
+- **Meaning:** triage has reached a decision on the issue as it stood:
+  accepted, declined, or more asked of its reporter.
+- **Applied by:** an agent during triage with the owner's approval, or
+  the owner.
+- **Description on GitHub:** Triage has reached a decision on this issue
+
+Triage takes only issues without the label, so an issue left undecided
+does not get it. An open issue that carries `triaged` without `accepted`
+is waiting on its reporter.
 
 ### Default Labels
 
