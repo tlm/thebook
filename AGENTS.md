@@ -44,3 +44,17 @@ actions.
 
 If harness guidance points back to project instructions already loaded,
 reuse that context rather than repeatedly traversing the same entry points.
+
+## Project Skills
+
+Skills for maintaining this repository live in `skills/`. They are not
+part of the consumer harness and are not published. Read one only when
+the user asks for it or its entry matches the current task.
+
+### [Issue triage](skills/issue-triage/SKILL.md)
+
+- **Applies to:** going through the open issues on this repository's
+  tracker with the user, judging each on its merit and labelling those
+  taken on, when the user asks to triage issues or to review incoming
+  feedback on the harness.
+- **Read policy:** Conditional.

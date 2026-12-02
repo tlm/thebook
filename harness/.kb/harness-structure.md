@@ -120,6 +120,11 @@ distributes it are outside it as well. The profile is where the grants
 that §6 keeps out of consumer guidance live. See
 [Personal profile](../../profile/.kb/personal-profile.md).
 
+Skills for maintaining this repository, such as issue triage, live in
+the root `skills/` directory and are indexed in the root `AGENTS.md`.
+They use the same `SKILL.md` format as consumer skills but are
+contributor material: specific to this project and never published.
+
 Contributor instructions and knowledge may live alongside consumer files
 for locality, but remain distinct by role. The document-standards knowledge
 in `harness/documents/.kb/` follows the repository-root convention; it does
