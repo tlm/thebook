@@ -36,3 +36,17 @@ When a skill adapts third-party material, credit its origin in a short
 attribution section in `SKILL.md`. Keep the full licence notice in a
 sibling `LICENSE` file stating that it covers that directory only, so the
 notice travels with the material without adding to the agent's context.
+
+
+# Concepts
+
+## Approval Requests
+
+Harness feedback asks for approval of one report in a message of its
+own. Its approval leads to a public post, and an answer to several
+things at once does not show which the user approved.
+
+Pacing is otherwise left to Grilling's caller setting. There is no rule
+of one question per message for every skill and workflow: a caller or
+the user may ask for questions together, and the operating contexts are
+read before every skill and workflow.

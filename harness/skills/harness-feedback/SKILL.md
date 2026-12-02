@@ -73,6 +73,11 @@ public, and each report needs the user's approval before it is filed.
 
 - Show the user the complete report as it would be posted: destination,
   title, body, and label.
+- Ask for approval of one report in a message of its own, with no other
+  report and no question from other work in progress. An answer to
+  several things at once does not show which of them the user approved.
+  Say what else is waiting on the user, and take it up once the report
+  is settled.
 - Agents MUST NOT file a report until the user has approved that text.
   Approval covers that report only. Show the report again if its text
   changes.
