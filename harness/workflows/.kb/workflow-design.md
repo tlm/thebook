@@ -134,7 +134,7 @@ material and a recorded exposure decision, not further prohibitions.
 
 ## Delivery Planning
 
-Four choices in the delivery-planning workflow are deliberate:
+Five choices in the delivery-planning workflow are deliberate:
 
 - It has no research loop. A technical gap becomes an investigation task
   and a specification gap a specification change task, so a plan can be
@@ -149,3 +149,10 @@ Four choices in the delivery-planning workflow are deliberate:
 - It does not relate plan items to commits or pull requests. A task may
   produce several changes or none, and how changes are divided and
   submitted is the delivering team's practice.
+- Its Definition of Done step offers
+  [suggested criteria](../../planning/done-criteria-suggestions.md) for
+  each level. Left to compose criteria from the step alone, an agent
+  listed work products, which are easier to name than outcomes. They are
+  suggestions and nothing is included until the user chooses it, so one
+  list does not shape every plan. They have their own file because the
+  workflow is read in full on every run and they serve one step.

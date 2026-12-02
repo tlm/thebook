@@ -146,6 +146,17 @@ What a project settles, such as its own mapping, stays with the project
 under §5: in its knowledge base, or otherwise in the workflow record. Do
 not record one project's settings in a tool's file.
 
+## Planning Material
+
+`planning/` holds material that a planning workflow step offers to the
+user, such as suggested done criteria. A file is reached from the step
+that uses it and is not routed from `HARNESS.md`, in the same way as
+tracker guidance.
+
+Material that supports one step lives here, not beside the workflows.
+`workflows/` holds only workflow definitions and their operating
+context, each definition a single file.
+
 ## Loading Paths
 
 A coordinating agent reaches guidance through `HARNESS.md`. A subagent

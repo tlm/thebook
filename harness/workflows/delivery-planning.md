@@ -141,14 +141,20 @@ each level of the plan.
 **Instructions:**
 
 - Agree done criteria for each level: the epic, each story, and each
-  task. Criteria cover goals, qualities, work products, and end states,
-  such as tests, merged and released code, documentation, release notes,
-  and manual checks.
+  task. An epic's criteria are the outcomes wanted when the work is
+  finished, stated at a high level, not a checklist of work products.
+  Stories and tasks may also name work products and checks, such as
+  tests, merged code, documentation, and manual checks.
 - Write criteria as the guide's Plan Items section requires. Keep each
   level to what it needs; do not add criteria that make an item hard to
   finish.
 - Read any definition of done the project already records and offer it as
   a starting point.
+- Read the
+  [done criteria suggestions](../planning/done-criteria-suggestions.md)
+  and offer those for the level under discussion, saying which fit this
+  work and why. Include nothing until the user chooses it, and reword
+  each chosen criterion for the work.
 - Settle done criteria with the user through grilling, with round focus
   limited to the level or item under discussion.
 
