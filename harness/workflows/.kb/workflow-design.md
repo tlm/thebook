@@ -134,7 +134,7 @@ material and a recorded exposure decision, not further prohibitions.
 
 ## Delivery Planning
 
-Three choices in the delivery-planning workflow are deliberate:
+Four choices in the delivery-planning workflow are deliberate:
 
 - It has no research loop. A technical gap becomes an investigation task
   and a specification gap a specification change task, so a plan can be
@@ -146,3 +146,6 @@ Three choices in the delivery-planning workflow are deliberate:
 - Published items do not point to the work item that holds their
   context. The planning tool is outside the harness, and the workflow
   does not try to bridge the two.
+- It does not relate plan items to commits or pull requests. A task may
+  produce several changes or none, and how changes are divided and
+  submitted is the delivering team's practice.

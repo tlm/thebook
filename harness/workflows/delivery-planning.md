@@ -198,13 +198,15 @@ each task.
 - Settle the choice with the user through grilling, with round focus on
   the delivery approach.
 - State the rules the chosen approach places on plan items. Landing in
-  pieces requires each task to leave the main branch safe to release. A
-  feature branch makes merging to the main branch a done criterion of a
-  story or the epic, not of each task.
+  pieces requires every change merged to the main branch to leave it
+  safe to release. A feature branch makes merging to the main branch a
+  done criterion of a story or the epic, not of each task.
 - Pass those rules to [Definition of Done](#definition-of-done) and
   [Work Breakdown](#work-breakdown).
-- Keep this step to where work lands. Other practice, such as review or
-  release expectations, belongs in done criteria.
+- Keep this step to where work lands. It does not decide how changes are
+  divided or submitted: a task may produce several changes or none, so
+  do not tie plan items to commits or pull requests. Other practice,
+  such as review or release expectations, belongs in done criteria.
 - When the work changes no code, record that this step does not apply.
 
 **Outcome:** an agreed delivery approach and the constraints it places
