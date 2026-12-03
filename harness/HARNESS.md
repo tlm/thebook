@@ -37,7 +37,7 @@ read, not instruction precedence.
 | [Security](security/GUIDANCE.md) | All agent work | Default |
 | [Language](language.md) | Written language, spelling, and style | Default |
 | [Judgement](judgement.md) | All agent work | Default |
-| [Source control](source-control/GUIDANCE.md) | Staging, committing, amending or rebasing, or handling unreachable commits | Conditional |
+| [Source control](source-control/GUIDANCE.md) | Staging, committing, amending or rebasing, handling unreachable commits, or drafting, creating, editing, or commenting on pull or merge requests | Conditional |
 | [Go](go/GUIDANCE.md) | Writing, changing, or reviewing Go code, tests, or docs | Conditional |
 | [Fusion](fusion/GUIDANCE.md) | Operating Autodesk Fusion to inspect, create, or change designs | Conditional |
 | [Markdown](documents/markdown.md) | Writing or modifying Markdown | Conditional |
