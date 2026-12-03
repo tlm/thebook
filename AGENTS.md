@@ -58,3 +58,10 @@ the user asks for it or its entry matches the current task.
   taken on, when the user asks to triage issues or to review incoming
   feedback on the harness.
 - **Read policy:** Conditional.
+
+### [Issue resolution](skills/issue-resolution/SKILL.md)
+
+- **Applies to:** taking one accepted issue on this repository's tracker
+  through to a finished change, when the user asks to work on or resolve
+  an issue.
+- **Read policy:** Conditional.
