@@ -134,7 +134,7 @@ material and a recorded exposure decision, not further prohibitions.
 
 ## Delivery Planning
 
-Five choices in the delivery-planning workflow are deliberate:
+Six choices in the delivery-planning workflow are deliberate:
 
 - It has no research loop. A technical gap becomes an investigation task
   and a specification gap a specification change task, so a plan can be
@@ -156,3 +156,10 @@ Five choices in the delivery-planning workflow are deliberate:
   suggestions and nothing is included until the user chooses it, so one
   list does not shape every plan. They have their own file because the
   workflow is read in full on every run and they serve one step.
+- Its input comes from one of two places: the user, as a document or a
+  description of the work, or the work item's released documents, such
+  as the output of the feature-specification workflow. It uses that
+  output when it exists and does not need that workflow to have run.
+  With no input from either it asks. A plan built on an inferred
+  description of the work looks as settled as one built on an agreed
+  one.

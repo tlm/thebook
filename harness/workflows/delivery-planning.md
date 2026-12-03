@@ -26,9 +26,11 @@ decide behaviour.
 
 ## Approach
 
-- Start from an agreed description of what is to be delivered. This is
-  usually an approved specification and its technical handover, but the
-  workflow does not require either.
+- Start from an agreed description of what is to be delivered. It is
+  either supplied by the user, as a document or a description of the
+  work, or found among the documents an earlier workflow released to
+  the work item, such as an approved specification and its technical
+  handover. Do not plan from a guess at what the work is.
 - Use the work item that holds the input, so the plan sits beside the
   work that led to it and later agents find both together.
 - Plan only as far as needed to understand the effort, doubt, and
@@ -113,14 +115,25 @@ and where the plan will be published.
 
 **Instructions:**
 
-- Identify the agreed description of the work and its version. Look
-  first at the released documents listed in the work item's
-  `workflow.log`. When it is a specification, confirm with the user that
-  it is approved.
-- Identify the technical document that accompanies it, such as a
-  technical handover, and its version. Read both as inputs.
+- Find the agreed description of the work in one of two places. Use
+  what the user supplied: a document, such as a specification, or a
+  description given in the conversation. Otherwise look at the released
+  documents listed in the work item's `workflow.log`, such as a
+  specification from an earlier workflow, and use those.
+- When neither gives an input, ask the user for it. Do not infer the
+  work from the repository or guess at it.
+- When the input is a specification, confirm with the user that it is
+  approved.
+- Read the technical document that accompanies it as an input, such as
+  a technical handover, when one was supplied or released. Otherwise
+  ask whether there is one.
 - Select the work item that holds the input, or create one following the
   operating context when there is none.
+- When the description was given in the conversation, write it to a
+  working file as the user gave it, without adding to it, and confirm it
+  with them. The plan then has an input it can name.
+- Note the version of each input, or the date it was supplied where it
+  has none.
 - Establish which planning tool the plan will be published to, if any.
 - Take a targeted look at the affected code or systems, enough to orient
   the breakdown. Do not survey the codebase.
