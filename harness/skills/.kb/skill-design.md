@@ -50,3 +50,35 @@ Pacing is otherwise left to Grilling's caller setting. There is no rule
 of one question per message for every skill and workflow: a caller or
 the user may ask for questions together, and the operating contexts are
 read before every skill and workflow.
+
+## Implementation Context Research
+
+The implementation context skill supplies a factual landscape for later
+decisions: current behaviour, relationships, data model and constraints,
+historical rationale, and existing test contracts. Its research follows
+relevant dependencies and history so superficial matches do not become
+unsupported conclusions.
+
+Data model research explains representable states, valid states, and the
+assumptions surrounding code relies on. It covers application, storage,
+and message representations and traces each significant constraint's
+origin, enforcement, and consumers. Explicit contracts, implementation
+restrictions, and unverified assumptions remain distinguishable, so a
+current restriction is not automatically treated as permanent. History
+and tests provide evidence about model evolution and invariant enforcement.
+
+It keeps implementation proposals out of its findings. Tests describe
+contracts and the limits of their evidence, not extension points for new
+coverage. Historical explanations distinguish recorded intent from
+inference and check whether later changes superseded the original reason.
+
+Significant historical findings explain what was established and its
+current relevance, with supporting commit SHAs and pull request references
+beside the claim. The report identifies its repository and baseline commit
+separately from relevant local changes. This lets future agents verify
+individual points and reassess changed context without repeating the
+whole investigation.
+
+The caller supplies the brief, repository, supporting context, and any
+findings destination. Shared workflow records remain with the caller.
+The skill is reached from its invoking step and loads only when needed.
