@@ -79,6 +79,12 @@ instructions within the task's scope and the applicable harness guidance.
   stories, and tasks, before the work is performed.
 - **Read policy:** Conditional.
 
+### [Delivery execution](workflows/delivery-execution.md)
+
+- **Applies to:** taking one plan task selected by the user through to
+  completion and meeting its definition of done.
+- **Read policy:** Conditional.
+
 ### [Code implementation](workflows/code-implementation.md)
 
 - **Applies to:** preparing a Git worktree and researching implementation

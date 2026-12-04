@@ -164,6 +164,31 @@ Six choices in the delivery-planning workflow are deliberate:
   description of the work looks as settled as one built on an agreed
   one.
 
+## Delivery Execution
+
+Delivery execution takes on one plan task per invocation. It reuses the
+work item that holds specification and planning context when available,
+but neither those earlier workflows nor their records are prerequisites.
+Readiness is checked before assignment and the transition to a started
+state, so the status reflects work that can begin.
+
+The planning system holds current task content, ownership, and status.
+For local planning, use the existing task record; when the only input is
+a released plan, execution ownership and status belong in the execution
+record rather than edits to the released document. Repeated invocations
+may concern different tasks in the same work item, so step records
+identify the task and preserve earlier outcomes.
+
+The perform-work step routes tasks involving code changes to Code
+Implementation after readiness and ownership are established. It supplies
+the current task, repository, authoritative work item location, and
+selected supporting context. Both workflows use the same work item and
+maintain their own records. Delivery Execution links to the implementation
+record, assesses returned evidence against the task's done criteria, and
+retains ownership and planning status. It respects the invoked workflow's
+stopping point and records remaining work; preparation and research alone
+do not complete a task requiring code changes.
+
 ## Code Implementation
 
 Code implementation has its own workflow definition so its procedure is
