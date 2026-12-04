@@ -79,6 +79,12 @@ instructions within the task's scope and the applicable harness guidance.
   stories, and tasks, before the work is performed.
 - **Read policy:** Conditional.
 
+### [Code implementation](workflows/code-implementation.md)
+
+- **Applies to:** preparing a Git worktree and researching implementation
+  context for one delivery task involving code changes.
+- **Read policy:** Conditional.
+
 ## Skills
 
 Skills are bounded instructions for a specific task. Each is a `SKILL.md`

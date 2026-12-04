@@ -163,3 +163,46 @@ Six choices in the delivery-planning workflow are deliberate:
   With no input from either it asks. A plan built on an inferred
   description of the work looks as settled as one built on an agreed
   one.
+
+## Code Implementation
+
+Code implementation has its own workflow definition so its procedure is
+loaded only when selected. It uses the shared work item selection contract,
+reusing the task's work item when supplied by a coordinating workflow or
+user, and maintains its own progress record. The result identifies the
+working location, research findings, and outstanding questions. The
+workflow ends after implementation context; task ownership and planning
+status remain with the caller.
+
+The first step establishes the Git repository and task worktree before
+implementation context is gathered. It verifies the current checkout,
+uses another local checkout or clones the source when needed, and selects
+the base from the delivery approach. For a new worktree based on an
+upstream branch, it fetches the selected remote and uses the refreshed
+remote-tracking reference; the local branch may still lag. Repository,
+worktree, branch, and starting revision are recorded so resumption can
+reuse the task's working state. The work item retains its authoritative
+location when code operations move to the worktree.
+
+Worktrunk determines worktree placement from its configured template;
+command details live in a guide loaded by the working-location step.
+Resolve the work item's absolute location before changing directories.
+Untracked or ignored workflow material stays at that location, and a
+worktree holding it must be retained. Worktrunk copying hooks can affect
+other files but do not change which work item location is authoritative.
+
+The implementation-context step delegates its research skill to a dedicated
+subagent so detailed exploration stays outside the coordinator's context.
+The coordinator supplies the skill location, task brief, established
+worktree, selected inputs, and an allocated findings destination. It uses
+the calling contract in the step without needing to preload the research
+procedure. Guidance loading and persistence follow the shared delegation
+contract.
+
+The researcher returns a concise summary pointing to durable findings.
+The coordinator verifies persistence, reads detail selectively, and owns
+the workflow record. A replacement researcher receives the existing
+findings and outstanding questions. Hosts without suitable subagent
+support use an explicit inline fallback with the same output contract.
+The returned findings establish context for subsequent implementation
+decisions, keeping research distinct from design.
