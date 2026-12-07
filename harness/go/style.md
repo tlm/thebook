@@ -171,6 +171,12 @@ These rules apply to writing Go code.
   brace-and-newline form for readability.
 - Group related logic together without blank lines between related
   statements. Use blank lines only to separate distinct blocks of logic.
+- Guard clauses that check different things are distinct blocks of
+  logic: separate them with a blank line. This includes different
+  properties of one value, such as its type, its content, and its
+  membership of a set. Keep guard clauses together when they make the
+  same check under different conditions, such as a lower and an upper
+  bound.
 - Do not use section divider comments (e.g. `// -----`).
 - Keep Go source lines within 80 characters. Allow exceptions for content
   that cannot reasonably be split, such as struct tags, tool directives,
