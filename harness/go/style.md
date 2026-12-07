@@ -7,6 +7,12 @@ These rules apply to writing Go code.
 
 - Prefer non-nested error handling; use guard clauses or `else if` chains to
   avoid nested `if` blocks for error checks.
+- When several error checks run only if a condition holds, and the
+  function carries on when it does not, a guard clause cannot flatten
+  them in place. Prefer extracting the checks into a function, where
+  the condition becomes a guard clause. For example, move the checks on
+  an optional value into a function that returns `nil` when the value
+  is absent.
 - Combine consecutive, mutually exclusive checks of the same error into an
   `if` / `else if` chain rather than separate `if` statements. This makes
   the alternatives explicit and prevents later checks from running after
