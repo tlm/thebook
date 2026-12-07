@@ -49,6 +49,10 @@ over their defaults for direct invocation.
   the caller or user. Default: settle ordinary technical decisions within
   the requested scope and existing direction. Do not silently redefine the
   required behaviour, done criteria, or external contracts.
+- **Model pools:** ordered references to shared lists of candidate models.
+  Default: [Deep reasoning](../../model-selection/deep-reasoning.md).
+  Caller-supplied pools replace the default. Pool order takes precedence,
+  followed by candidate order within each pool.
 - **Output and working material:** the approach destination and destinations
   or an allocation convention for participant findings and revisions.
   Default: return the approach in the response without creating files.
@@ -89,6 +93,24 @@ the coordinator can relay findings, proposals, and questions faithfully.
 - Identify the significant questions the approach must settle. Relate them
   to the task's done criteria, including any criteria that later delivery
   activities must address.
+
+### Select the Participants
+
+- Read the supplied model pools and resolve their candidates, including
+  variants, against the host's available models and permitted selection
+  mechanisms. Skip unavailable candidates and record the reasons. Pool
+  membership expresses a preference; it does not grant permission to select
+  models.
+- In the supplied order, select the first two available candidates with
+  distinct underlying models. Different provider routes or variants of the
+  same underlying model do not count as different models. If only one
+  candidate is available, use it in two separate contexts and report that
+  reuse. If none is available, return a blocked result identifying the
+  selection constraint. Keep selections within the supplied pools.
+- Record the exact model reference and variant selected for each
+  participant. If the host cannot apply the selection, report the limitation
+  and return a partial result rather than claiming the requested models
+  were used.
 - Establish output ownership before assigning work. The coordinator owns
   the consolidated approach. Each participant writes only its allocated
   findings file, or returns findings for the coordinator to retain. Verify
@@ -209,7 +231,8 @@ contributions propose revisions rather than concurrently editing it.
 
 Return or record enough information for the caller to maintain its current
 position: active input and approach versions, participant assignments and
-outcomes, supporting-file links, outstanding concerns, and next action.
+their model references and variants, outcomes, supporting-file links,
+outstanding concerns, and next action.
 Keep detailed findings in their allocated files. Do not create another
 authoritative workflow status record or retain a full conversation
 transcript as the design rationale.
@@ -226,5 +249,6 @@ Produce the implementation approach using the linked format. Return a
 concise summary containing its status, chosen approach, significant
 decisions, assumptions or blockers, and next action. Link to the persisted
 approach and supporting findings when present; otherwise include the
-approach in the response. State any missing investigation or peer
+approach in the response. Identify the selected models and variants, any
+model reuse or selection limitation, and missing investigation or peer
 assessment. Completion returns control to the caller.

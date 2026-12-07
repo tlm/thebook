@@ -184,6 +184,8 @@ design, settling how to produce and verify the requested change.
   - **Decision boundaries:** agreed scope, requirements, settled choices,
     and any decisions reserved for the caller or user. Resolve ordinary
     technical choices within those boundaries using the skill's process.
+  - **Model pools:** pass through any pools supplied by the caller;
+    otherwise use the skill's default.
   - **Output and working material:** allocate approach revisions and
     participant findings using the shared working-file naming convention,
     with `implementation-approach` as the step. Allocate destinations before
@@ -191,9 +193,9 @@ design, settling how to produce and verify the requested change.
   - **Effort limit:** pass through any limit supplied by the caller;
     otherwise use the skill's default.
 - Maintain this step's record with the task and input versions, participant
-  assignments and outcomes, current approach, peer assessment links,
-  unresolved concerns, and next action. Keep detailed findings and design
-  rationale in the working files.
+  assignments with their selected models and variants, outcomes, current
+  approach, peer assessment links, unresolved concerns, and next action.
+  Keep detailed findings and design rationale in the working files.
 - When the pair corrects findings about the existing system, reconcile them
   through the `implementation-context` step. Record which updated findings
   this step uses and reassess affected design decisions.

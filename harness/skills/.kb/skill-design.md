@@ -113,3 +113,11 @@ and assessing proposals. Final assessments and the coordinator's readiness
 decision include adherence to that guidance. The approach references rules
 that materially determine a choice and explains any permitted departures;
 unresolved guidance conflicts affecting implementation remain blockers.
+
+The skill's model pool setting defaults to the shared deep-reasoning pool.
+Callers can replace it with ordered pool references. This keeps model
+membership and preference order in reusable lists while the skill owns
+selection of its two participants. It prefers distinct underlying models
+and permits one available model in two independent contexts. Records retain
+the selected model references and variants alongside the assignments so
+later assessment can identify which pairing produced an approach.

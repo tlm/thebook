@@ -157,6 +157,18 @@ Material that supports one step lives here, not beside the workflows.
 `workflows/` holds only workflow definitions and their operating
 context, each definition a single file.
 
+## Model Selection
+
+`model-selection/` holds shared model pools grouped by broad capability.
+Each file describes its intended use and lists exact model references and
+variants in preference order. Skills link to the pools they use and accept
+caller overrides, so consumers load only the relevant lists.
+
+Pools own membership and ordering; skills own participant counts,
+selection rules, and fallback behaviour. Keep pool contents independent of
+particular skills. Host selection controls and permissions remain separate
+from these preferences.
+
 ## Loading Paths
 
 A coordinating agent reaches guidance through `HARNESS.md`. A subagent

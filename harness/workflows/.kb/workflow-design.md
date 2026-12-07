@@ -235,10 +235,11 @@ decisions, keeping research distinct from design.
 The implementation-approach step invokes the paired design skill after
 worktree setup and context research. The workflow coordinator runs the
 pairing process with two participants, supplying the brief, source
-worktree, current findings, decision boundaries, and any caller effort
-limit. Working files use the step's name and the shared allocation and
-persistence contracts; the step record identifies current inputs, approach
-and peer assessments, outstanding concerns, and next action.
+worktree, current findings, decision boundaries, and any caller model pool
+or effort overrides. Working files use the step's name and the shared
+allocation and persistence contracts; the step record identifies current
+inputs, model selections, approach and peer assessments, outstanding
+concerns, and next action.
 
 The skill owns the collaboration procedure and design output format. The
 workflow owns records and reconciliation across steps. Corrections to
