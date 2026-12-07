@@ -82,3 +82,34 @@ whole investigation.
 The caller supplies the brief, repository, supporting context, and any
 findings destination. Shared workflow records remain with the caller.
 The skill is reached from its invoking step and loads only when needed.
+
+## Paired Implementation Approach
+
+The approach-development skill uses two separate participant contexts and
+a coordinator. Both participants investigate and propose solutions. Their
+initial assessments are independent; subsequent exchanges develop one
+approach. Driving and examining a proposal are assignment responsibilities,
+not permanent roles that leave one participant only criticising.
+
+The skill entry contains the coordinating procedure. Shared participant
+instructions and the output format are linked references, allowing bounded
+assignments without recursively starting another pair. Participant
+instructions load the skill operating context so guidance is not assumed
+to be inherited. The caller supplies inputs and storage conventions and
+retains shared workflow records; the coordinator owns the approach and
+assigns separate destinations for peer findings.
+
+The output settles significant code structure, naming, interfaces, data,
+behaviour, and verification, with evidence and rationale for consequential
+choices. It distinguishes chosen decisions from illustrative sketches and
+unresolved questions. Both peers assess the same final version, and changed
+decisions require reassessing affected conclusions. The coordinator can
+settle supported technical choices within the assignment while preserving
+material dissent. Missing evidence or peer assessment remains visible in
+blocked or partial results; agreement alone does not establish readiness.
+
+Participants use applicable harness and project guidance when developing
+and assessing proposals. Final assessments and the coordinator's readiness
+decision include adherence to that guidance. The approach references rules
+that materially determine a choice and explains any permitted departures;
+unresolved guidance conflicts affecting implementation remain blockers.

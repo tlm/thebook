@@ -164,8 +164,8 @@ or method, retaining responsibility for its done criteria.
   unclear route with the user. Load only the guidance needed for that work.
 - Follow the selected workflow's scope and stopping conditions. When it
   returns, verify its outputs are available and assess the result against
-  the task's done criteria. Worktree preparation and context research alone
-  do not complete a task that requires code changes.
+  the task's done criteria. Worktree preparation, context research, and an
+  implementation approach do not complete a task that requires code changes.
 - Record the returned outcome, links to supporting records and artefacts,
   outstanding criteria, blockers, and next action in this step's section.
   Report the result and remaining work to the user. Keep detailed progress

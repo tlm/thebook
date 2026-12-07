@@ -186,8 +186,8 @@ selected supporting context. Both workflows use the same work item and
 maintain their own records. Delivery Execution links to the implementation
 record, assesses returned evidence against the task's done criteria, and
 retains ownership and planning status. It respects the invoked workflow's
-stopping point and records remaining work; preparation and research alone
-do not complete a task requiring code changes.
+stopping point and records remaining work; preparation, research, and an
+implementation approach do not complete a task requiring code changes.
 
 ## Code Implementation
 
@@ -195,9 +195,9 @@ Code implementation has its own workflow definition so its procedure is
 loaded only when selected. It uses the shared work item selection contract,
 reusing the task's work item when supplied by a coordinating workflow or
 user, and maintains its own progress record. The result identifies the
-working location, research findings, and outstanding questions. The
-workflow ends after implementation context; task ownership and planning
-status remain with the caller.
+working location, research findings, implementation approach and its
+status, and outstanding questions. The workflow ends after approach
+development; task ownership and planning status remain with the caller.
 
 The first step establishes the Git repository and task worktree before
 implementation context is gathered. It verifies the current checkout,
@@ -231,3 +231,18 @@ findings and outstanding questions. Hosts without suitable subagent
 support use an explicit inline fallback with the same output contract.
 The returned findings establish context for subsequent implementation
 decisions, keeping research distinct from design.
+
+The implementation-approach step invokes the paired design skill after
+worktree setup and context research. The workflow coordinator runs the
+pairing process with two participants, supplying the brief, source
+worktree, current findings, decision boundaries, and any caller effort
+limit. Working files use the step's name and the shared allocation and
+persistence contracts; the step record identifies current inputs, approach
+and peer assessments, outstanding concerns, and next action.
+
+The skill owns the collaboration procedure and design output format. The
+workflow owns records and reconciliation across steps. Corrections to
+findings about the existing system return to implementation-context, while
+implementation-approach records which findings it used and reassesses
+affected decisions. Its returned status describes approach readiness, not
+task completion, and preserves partial or blocked outcomes for resumption.

@@ -87,8 +87,9 @@ instructions within the task's scope and the applicable harness guidance.
 
 ### [Code implementation](workflows/code-implementation.md)
 
-- **Applies to:** preparing a Git worktree and researching implementation
-  context for one delivery task involving code changes.
+- **Applies to:** preparing a Git worktree, researching implementation
+  context, and developing an implementation approach for one delivery task
+  involving code changes.
 - **Read policy:** Conditional.
 
 ## Skills

@@ -1,8 +1,9 @@
 ---
 name: code-implementation
 description: >-
-  Preparing a Git worktree and researching implementation context for one
-  delivery task involving code changes.
+  Preparing a Git worktree, researching implementation context, and
+  developing an implementation approach for one delivery task involving
+  code changes.
 ---
 
 # Code Implementation
@@ -14,9 +15,10 @@ Before executing this workflow, read and follow
 
 ## Goal
 
-Establish the working location and factual context for implementing one
-delivery task. Return the task worktree, research findings, and outstanding
-questions to the coordinating workflow or user.
+Establish the working location, factual context, and concrete approach for
+implementing one delivery task. Return the task worktree, research findings,
+implementation approach, and outstanding questions to the coordinating
+workflow or user.
 
 ## Inputs
 
@@ -47,15 +49,21 @@ worktree. Record enough information to find partial changes and validation
 results. Check the actual working state before continuing, and follow
 links to further context as needed.
 
+Use the `implementation-approach` section to find the current approach,
+its input versions, peer assessments, and outstanding concerns. Continue
+from that position, revisiting affected decisions when the inputs change.
+
 ## Steps
 
 Begin with [Establish Working Location](#establish-working-location),
-then [Establish Implementation Context](#establish-implementation-context).
-End this workflow after implementation context. Return the established
-working location, a concise account of the findings, links to the durable
-research, and outstanding questions. If blocked, report what was completed
-and what is needed to continue. Revisit the affected step when its inputs
-or working state change.
+then [Establish Implementation Context](#establish-implementation-context),
+then [Develop Implementation Approach](#develop-implementation-approach).
+End this workflow after approach development. Return the established
+working location, a concise account of the findings and chosen approach,
+the approach's status, links to supporting material, and outstanding
+questions. If blocked or partial, report what was completed and what is
+needed to continue. Revisit the affected step when its inputs or working
+state change.
 
 ### Establish Working Location
 
@@ -152,3 +160,48 @@ supported by evidence, to inform later implementation decisions.
 **Outcome:** a factual account of the current behaviour, relationships,
 data model and constraints, historical rationale, and existing test
 contracts, with supporting evidence and open questions.
+
+### Develop Implementation Approach
+
+**Name:** `implementation-approach`
+
+**Purpose:** establish a concrete implementation approach through paired
+design, settling how to produce and verify the requested change.
+
+**Instructions:**
+
+- Use the established task worktree and implementation-context findings,
+  including their known limitations. Read and use
+  [Approach development](../skills/develop-implementation-approach/SKILL.md).
+  The workflow coordinator runs the skill and coordinates its two
+  participants. Supply these caller settings:
+  - **Design brief:** the selected task, expected outcome, scope, and done
+    criteria.
+  - **Repository:** the established task worktree.
+  - **Supporting context:** the current implementation-context findings,
+    relevant specification, technical material, settled decisions, and any
+    previous approach and outstanding concerns.
+  - **Decision boundaries:** agreed scope, requirements, settled choices,
+    and any decisions reserved for the caller or user. Resolve ordinary
+    technical choices within those boundaries using the skill's process.
+  - **Output and working material:** allocate approach revisions and
+    participant findings using the shared working-file naming convention,
+    with `implementation-approach` as the step. Allocate destinations before
+    assignments and follow the shared persistence contract.
+  - **Effort limit:** pass through any limit supplied by the caller;
+    otherwise use the skill's default.
+- Maintain this step's record with the task and input versions, participant
+  assignments and outcomes, current approach, peer assessment links,
+  unresolved concerns, and next action. Keep detailed findings and design
+  rationale in the working files.
+- When the pair corrects findings about the existing system, reconcile them
+  through the `implementation-context` step. Record which updated findings
+  this step uses and reassess affected design decisions.
+- Verify the approach and available participant findings were persisted.
+  Record the skill's `ready`, `blocked`, or `partial` result with its basis
+  and remaining work. Return that result to the caller; readiness describes
+  the approach, not completion of the delivery task.
+
+**Outcome:** a persisted implementation approach and available peer
+assessments, with a readiness status, supporting rationale, and any
+outstanding decisions, blockers, or next action.
