@@ -50,6 +50,30 @@ equivalent signatures or badges. Do not alter existing human attribution.
 
 ## Commit Messages
 
+A commit message exists to record why a change was made. The diff
+already shows what changed; the reason is lost unless the message carries
+it. People and agents reading the history later rely on that reason to
+decide whether the change can safely be altered, extended, or reverted.
+
+- Every commit message MUST state why the change was made: the problem
+  or need that prompted it, and what was wrong or missing before. Where
+  relevant, record why this approach was chosen over the obvious
+  alternative, the constraints that shaped it, and what was deliberately
+  left out.
+- Take the reason from the task, the user's request, and decisions made
+  during the work, not from the diff. Do not copy secrets or confidential
+  material into the message.
+- Agents MUST NOT invent a rationale. An invented reason misleads readers
+  who trust it. If the reason is unknown, ask the user.
+- A restatement of the change is not a reason, and neither is a generic
+  benefit such as "improve clarity". If the message could have been
+  written from the diff alone, it is incomplete.
+- Describe the change in the first-line summary and give the reason in
+  the body. Omit the body only when the summary already makes the reason
+  evident, such as correcting a typo.
+- Keep messages proportionate to the change. Proportion governs length,
+  not whether the reason appears; one sentence can be enough. Do not
+  repeat the diff or add prose to satisfy a length quota.
 - Use Conventional Commits only when it is an established project
   convention. Check contributor guidance, commit-message tooling, and
   recent history. Otherwise, follow the project's existing message style;
@@ -62,14 +86,7 @@ equivalent signatures or badges. Do not alter existing human attribution.
   [History Preservation](#history-preservation) rules below.
 - Aim to keep the first-line summary within 80 characters. Keep it concise
   and descriptive rather than filling the available space.
-- Separate the summary from any message body with a blank line. Use the
-  body for rationale and important context that does not fit the summary.
-- Write for future maintainers investigating why a change exists. Explain
-  its purpose, relevant context, and reasoning that is not apparent from
-  the diff. Record important constraints and trade-offs where useful.
-- Keep messages proportionate to the change. A short explanation can be
-  sufficient; do not repeat the diff or add prose to satisfy a length
-  quota. Use a body when the summary alone cannot preserve the context.
+- Separate the summary from the message body with a blank line.
 - Apply this guidance to new commits; do not rewrite existing history
   merely to adjust message length.
 
