@@ -66,8 +66,24 @@ detail to begin work and recognise progress: affected areas, intended
 changes, and the checks useful at each increment. Include documentation
 changes where the task affects documented behaviour or contracts.
 
-Keep this sequence focused on the task. It is an implementation guide,
-not a command transcript or a replacement for the caller's delivery plan.
+- **Commits:** map the increments to proposed commits organised around
+  coherent purposes. State their scope, order, and dependencies. Identify
+  checks at useful commit boundaries and any intentionally incomplete
+  intermediate state permitted by project guidance.
+- **Pull or merge requests:** group the commits into one or more requests.
+  State each request's scope, dependencies, review and merge order, and
+  verification needed before it can merge. Explain any branch relationships
+  needed to support the grouping.
+
+Explain why these boundaries support implementation, review, and
+integration. Keep the breakdown proportionate: one commit and one request
+may be sufficient for a small task.
+
+Keep this sequence focused on the task and consistent with the caller's
+agreed delivery structure. Identify any necessary revision to that structure
+and return decisions outside the assignment's boundaries to the caller.
+Revisit the composition when implementation evidence changes dependencies
+or suitable boundaries, recording the reason for the revision.
 
 ## Verification
 

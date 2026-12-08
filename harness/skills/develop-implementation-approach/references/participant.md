@@ -93,6 +93,9 @@ in your response. Check whether:
   or an explicit account of the later delivery activity responsible for it.
 - The significant structure, interfaces, model, and behaviour are concrete
   enough to implement and consistent with one another.
+- The implementation sequence has coherent commit and pull or merge request
+  boundaries, clear dependencies, a workable review and merge order, and
+  useful verification points within the agreed delivery structure.
 - The approach follows applicable harness and project guidance. Identify
   unresolved conflicts and explain any departures permitted by that
   guidance.

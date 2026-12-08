@@ -17,6 +17,7 @@ Before executing this skill, read and follow
 
 Produce an implementation approach that settles the significant structural,
 behavioural, interface, and data model decisions needed to implement a task.
+Plan how the work is divided into commits and pull or merge requests.
 Include concrete names and code sketches where they remove ambiguity, and
 explain the evidence and trade-offs supporting consequential choices.
 
@@ -42,13 +43,15 @@ over their defaults for direct invocation.
 - **Repository:** the worktree to inspect. Default: the current repository;
   establish its identity before relying on its contents.
 - **Supporting context:** implementation-context findings, specifications,
-  technical material, decisions, and previous approaches or concerns.
-  Default: available material linked from the task and project guidance.
+  technical material, agreed delivery approach, decisions, and previous
+  approaches or concerns. Default: available material linked from the task
+  and project guidance.
   Prior research is useful input, not a prerequisite for this skill.
 - **Decision boundaries:** choices already settled and choices reserved for
   the caller or user. Default: settle ordinary technical decisions within
   the requested scope and existing direction. Do not silently redefine the
-  required behaviour, done criteria, or external contracts.
+  required behaviour, done criteria, external contracts, or agreed delivery
+  boundaries.
 - **Model pools:** ordered references to shared lists of candidate models.
   Default: [Deep reasoning](../../model-selection/deep-reasoning.md).
   Caller-supplied pools replace the default. Pool order takes precedence,
@@ -157,9 +160,11 @@ the coordinator can relay findings, proposals, and questions faithfully.
   challenge. Compare credible alternatives where a decision warrants it;
   do not invent competing designs merely to populate a comparison.
 - Settle the significant code structure, names, interfaces, data model,
-  behaviour, compatibility consequences, and verification using the
-  approach format. Keep routine coding detail flexible where it does not
-  affect the contract or feasibility of the design.
+  behaviour, compatibility consequences, implementation sequence, and
+  verification using the approach format. Include how changes are divided
+  into commits and pull or merge requests. Keep routine coding detail
+  flexible where it does not affect the contract or feasibility of the
+  design.
 - Keep new findings about existing behaviour distinguishable from proposed
   changes. If they contradict supplied research, identify the affected
   claim and supporting evidence for the caller to reconcile.

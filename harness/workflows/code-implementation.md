@@ -179,11 +179,12 @@ design, settling how to produce and verify the requested change.
     criteria.
   - **Repository:** the established task worktree.
   - **Supporting context:** the current implementation-context findings,
-    relevant specification, technical material, settled decisions, and any
-    previous approach and outstanding concerns.
-  - **Decision boundaries:** agreed scope, requirements, settled choices,
-    and any decisions reserved for the caller or user. Resolve ordinary
-    technical choices within those boundaries using the skill's process.
+    relevant specification, technical material, agreed delivery approach,
+    settled decisions, and any previous approach and outstanding concerns.
+  - **Decision boundaries:** agreed scope, requirements, delivery structure,
+    settled choices, and any decisions reserved for the caller or user.
+    Resolve ordinary technical choices within those boundaries using the
+    skill's process.
   - **Model pools:** pass through any pools supplied by the caller;
     otherwise use the skill's default.
   - **Output and working material:** allocate approach revisions and
@@ -204,6 +205,7 @@ design, settling how to produce and verify the requested change.
   and remaining work. Return that result to the caller; readiness describes
   the approach, not completion of the delivery task.
 
-**Outcome:** a persisted implementation approach and available peer
-assessments, with a readiness status, supporting rationale, and any
-outstanding decisions, blockers, or next action.
+**Outcome:** a persisted implementation approach, including commit and pull
+or merge request composition, and available peer assessments, with a
+readiness status, supporting rationale, and any outstanding decisions,
+blockers, or next action.

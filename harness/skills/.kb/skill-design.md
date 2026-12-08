@@ -100,13 +100,18 @@ retains shared workflow records; the coordinator owns the approach and
 assigns separate destinations for peer findings.
 
 The output settles significant code structure, naming, interfaces, data,
-behaviour, and verification, with evidence and rationale for consequential
-choices. It distinguishes chosen decisions from illustrative sketches and
-unresolved questions. Both peers assess the same final version, and changed
-decisions require reassessing affected conclusions. The coordinator can
-settle supported technical choices within the assignment while preserving
-material dissent. Missing evidence or peer assessment remains visible in
-blocked or partial results; agreement alone does not establish readiness.
+behaviour, verification, and commit and pull or merge request composition,
+with evidence and rationale for consequential choices. Its implementation
+sequence maps increments to commits and requests, with dependencies,
+verification boundaries, and review and merge order. It respects the
+caller's agreed delivery structure and scales the breakdown to the task.
+It distinguishes chosen decisions from illustrative sketches and unresolved
+questions. Both peers assess the same final version, including its work
+composition, and changed decisions require reassessing affected conclusions.
+The coordinator can settle supported technical choices within the assignment
+while preserving material dissent. Missing evidence or peer assessment
+remains visible in blocked or partial results; agreement alone does not
+establish readiness.
 
 Participants use applicable harness and project guidance when developing
 and assessing proposals. Final assessments and the coordinator's readiness
