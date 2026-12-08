@@ -28,9 +28,11 @@ starting perspectives. Subsequent exchanges improve one shared approach.
 Agreement is useful, but the result must stand on its evidence and coverage
 of the task.
 
-This is a design activity. Produce the approach and supporting findings;
-leave product code, tests, and configuration unchanged. Planned changes and
-verification are part of the output, not evidence of completed work.
+This is a design activity. The coordinator and participants MUST stay within
+the supplied scope and decision boundaries and MUST leave product code,
+tests, and configuration unchanged. Produce the approach and supporting
+findings. Planned changes and verification are part of the output, not
+evidence of completed work.
 
 ## Caller Settings
 
@@ -49,9 +51,9 @@ over their defaults for direct invocation.
   Prior research is useful input, not a prerequisite for this skill.
 - **Decision boundaries:** choices already settled and choices reserved for
   the caller or user. Default: settle ordinary technical decisions within
-  the requested scope and existing direction. Do not silently redefine the
-  required behaviour, done criteria, external contracts, or agreed delivery
-  boundaries.
+  the requested scope and existing direction. The coordinator and
+  participants MUST NOT silently redefine the required behaviour, done
+  criteria, external contracts, or agreed delivery boundaries.
 - **Model pools:** ordered references to shared lists of candidate models.
   Default: [Deep reasoning](../../model-selection/deep-reasoning.md).
   Caller-supplied pools replace the default. Pool order takes precedence,
@@ -78,10 +80,11 @@ brief, source baseline, decision boundaries, and relevant supporting
 material. Their assignments identify the current phase and expected output.
 They do not create further pairs or take over shared records.
 
-Use two distinct contexts even when the host runs their assignments in
-sequence. Keep the participants available for follow-up assignments when
-the host supports it. Direct communication between them is not required:
-the coordinator can relay findings, proposals, and questions faithfully.
+The coordinator MUST use two distinct contexts even when the host runs their
+assignments in sequence. Keep the participants available for follow-up
+assignments when the host supports it. Direct communication between them is
+not required: the coordinator can relay findings, proposals, and questions
+faithfully.
 
 ## Procedure
 
@@ -109,28 +112,30 @@ the coordinator can relay findings, proposals, and questions faithfully.
   same underlying model do not count as different models. If only one
   candidate is available, use it in two separate contexts and report that
   reuse. If none is available, return a blocked result identifying the
-  selection constraint. Keep selections within the supplied pools.
+  selection constraint. The coordinator MUST keep selections within the
+  supplied pools.
 - Record the exact model reference and variant selected for each
-  participant. If the host cannot apply the selection, report the limitation
-  and return a partial result rather than claiming the requested models
-  were used.
+  participant. If the host cannot apply the selection, the coordinator MUST
+  report the limitation and return a partial result rather than claiming
+  the requested models were used.
 - Establish output ownership before assigning work. The coordinator owns
-  the consolidated approach. Each participant writes only its allocated
-  findings file, or returns findings for the coordinator to retain. Verify
+  the consolidated approach. Each participant MUST write only its allocated
+  findings file, or return findings for the coordinator to retain. Verify
   file-writing capability and persistence rather than assuming either.
 - Give each participant the shared instructions, input locations, action
   boundaries, and expected output. Require it to load the operating context
   linked from those instructions; do not assume inherited guidance.
-- If two suitable agent contexts are unavailable, report that limitation.
-  Return any useful approach as partial, identifying the missing peer
-  assessment. Do not represent one context acting out both roles as an
-  independent pair.
+- If two suitable agent contexts are unavailable, the coordinator MUST
+  report that limitation and return any useful approach as partial,
+  identifying the missing peer assessment. It MUST NOT represent one context
+  acting out both roles as an independent pair.
 
 ### Obtain Independent Initial Assessments
 
 - Ask each participant to inspect the inputs and form an initial view
-  before receiving the other's proposal. Keep these assignments independent;
-  do not expose or ask them to read each other's initial findings yet.
+  before receiving the other's proposal. The coordinator MUST keep these
+  assignments independent and MUST NOT expose or ask them to read each
+  other's initial findings yet.
 - Request a concise candidate approach, the constraints supporting it,
   significant decisions, and uncertainties that could change it. Important
   claims should be checked against underlying sources. A complete duplicate
@@ -183,16 +188,16 @@ the coordinator can relay findings, proposals, and questions faithfully.
   effort, and ability to verify the result. Prefer the simplest approach
   that fully meets the requirements and relevant constraints.
 - When several approaches remain valid, select one and explain the
-  consequential trade-off. The coordinator may settle a technical choice
-  within the decision boundaries; retain material dissent and its basis.
-  Neither a vote nor confidence substitutes for supporting evidence.
+  consequential trade-off. The coordinator MAY settle a technical choice
+  within the decision boundaries and MUST retain material dissent and its
+  basis. Neither a vote nor confidence substitutes for supporting evidence.
 - Use explicit assumptions when they are defensible and their consequences
   are understood. Identify what would invalidate them. Do not use an
   assumption to conceal a contradiction or bypass a required outcome.
 - Ask the caller or user only when progress requires information or a
   decision the pair cannot establish within its assignment. State the
-  precise blocker, what was investigated, and the answer needed. Continue
-  independent parts of the approach where possible.
+  precise blocker, what was investigated, and the answer needed. The pair
+  MAY continue independent parts of the approach.
 
 ### Converge and Assess the Final Version
 
@@ -201,37 +206,38 @@ the coordinator can relay findings, proposals, and questions faithfully.
   identify a discriminating investigation or make a supported choice among
   valid options. If neither is possible, record the unresolved issue and
   conclude with the appropriate result status.
-- Consolidate the approach and give both participants the same exact
-  version for final assessment. Identify it by its allocated filename or
-  an explicit revision label when working in the conversation.
+- Consolidate the approach. The coordinator MUST give both participants the
+  same exact version for final assessment. Identify it by its allocated
+  filename or an explicit revision label when working in the conversation.
 - Ask each to assess coverage of the done criteria, technical consistency,
   supporting evidence, feasibility, and adherence to applicable harness and
   project guidance. Identify unresolved conflicts, explain any departures
   permitted by that guidance, and assess the disposition of material
   concerns. Require remaining objections to identify the affected decision
   and its consequence. A generic statement of agreement is insufficient.
-- Reconcile their assessments. A material revision needs renewed assessment
-  of the affected parts against the new version. A changed source baseline
-  also requires reconsidering dependent findings and decisions.
-- Return **ready** when the approach settles the significant decisions,
-  accounts for the done criteria and verification, follows applicable
-  harness and project guidance, and has both peer assessments reconciled
-  with no unresolved blocker to implementation. An unresolved guidance
-  conflict affecting implementation is a blocker.
+- Reconcile their assessments. A material revision MUST receive renewed
+  assessment of the affected parts against the new version. A changed source
+  baseline also requires reconsidering dependent findings and decisions.
+- The coordinator MUST NOT return **ready** unless the approach settles the
+  significant decisions, accounts for the done criteria and verification,
+  follows applicable harness and project guidance, and has both peer
+  assessments reconciled with no unresolved blocker to implementation. An
+  unresolved guidance conflict affecting implementation is a blocker.
   State residual assumptions and limitations. Ready describes the
   approach; it does not mean the task has been implemented or verified.
 - Return **blocked** when a necessary fact or decision remains unavailable.
   Return **partial** when work or peer assessment is incomplete, including
   interruption, participant failure, or an exhausted effort limit. Preserve
-  useful conclusions and identify the next action. Do not force agreement
-  or weaken a requirement to declare the approach ready.
+  useful conclusions and identify the next action. The coordinator and
+  participants MUST NOT force agreement or weaken a requirement to declare
+  the approach ready.
 
 ## Persistence and Resumption
 
 When the caller supplies durable storage, retain meaningful findings and
 approach revisions as work progresses. Follow its allocation convention,
 preserve superseded versions, and verify that returned work was persisted.
-The coordinator is the sole writer of the consolidated approach; peer
+The coordinator MUST be the sole writer of the consolidated approach; peer
 contributions propose revisions rather than concurrently editing it.
 
 Return or record enough information for the caller to maintain its current

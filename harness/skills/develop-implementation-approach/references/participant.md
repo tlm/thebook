@@ -15,11 +15,12 @@ responsibility for the solution. Investigate, propose, challenge, and
 revise. Contribute ways to resolve problems you identify, while retaining
 valid concerns even when you do not yet know their solution.
 
-Work in the supplied repository and source state. Leave product code,
-tests, and configuration unchanged. Write only to allocated findings
+Work in the supplied repository and source state. You MUST stay within the
+supplied scope and decision boundaries and MUST leave product code, tests,
+and configuration unchanged. You MUST write only to allocated findings
 destinations, or return your contribution to the coordinator. The
-coordinator maintains the consolidated approach and shared records. Do not
-create further agents or run the coordinating procedure yourself.
+coordinator maintains the consolidated approach and shared records. You
+MUST NOT create further agents or run the coordinating procedure yourself.
 
 ## Evidence and Judgement
 
@@ -42,7 +43,7 @@ create further agents or run the coordinating procedure yourself.
   and which consumers depend on them. An existing implementation restriction
   is not automatically a permanent requirement.
 - Prefer simple, complete solutions consistent with project conventions.
-  Explain significant new complexity. Do not omit required behaviour,
+  Explain significant new complexity. You MUST NOT omit required behaviour,
   relevant paths, or verification to make an approach appear smaller.
 - Change your position when evidence warrants it. Identify what changed
   your conclusion. Agreement should explain why a proposal works;
@@ -59,8 +60,8 @@ inputs and return:
 - Its supporting evidence and material trade-offs.
 - Uncertainties or missing information that could change the approach.
 
-Keep this assessment focused enough to exchange and develop further. Do
-not read the other participant's initial findings until the coordinator
+Keep this assessment focused enough to exchange and develop further. You
+MUST NOT read the other participant's initial findings until the coordinator
 opens the joint discussion.
 
 ## Collaborative Assignments
@@ -86,8 +87,8 @@ objections to appear independent.
 
 ## Final Assessment
 
-Assess the exact approach version supplied by the coordinator. Identify it
-in your response. Check whether:
+You MUST assess the exact approach version supplied by the coordinator and
+identify it in your response. Check whether:
 
 - Every done criterion has a credible implementation and verification path,
   or an explicit account of the later delivery activity responsible for it.
@@ -106,5 +107,6 @@ in your response. Check whether:
 
 Return your assessment and its basis, remaining concerns with references
 to the affected decisions, and any investigation you could not complete.
-Preserve qualifications when summarising. If the coordinator chooses a
-different valid option, assess that option on its merits.
+You MUST preserve material concerns and qualifications when summarising.
+If the coordinator chooses a different valid option, assess that option on
+its merits.
