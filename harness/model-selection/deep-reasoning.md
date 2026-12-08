@@ -6,7 +6,12 @@ evidence.
 
 ## Models
 
-Candidates are listed in preference order, including their variants:
+Candidates are listed in preference order:
 
-1. `openai/gpt-6-astra#high`
-2. `openrouter/anthropic/claude-opus-5.5#high`
+1. Model: `openai/gpt-6-astra`; reasoning level: `high`.
+2. Model: `anthropic/claude-opus-5-5`; reasoning level: `high`.
+3. Model: `openrouter/anthropic/claude-opus-5.5`;
+   reasoning level: `high`.
+
+Resolve each model and reasoning level against the host's catalogue,
+using the host's supported invocation syntax.

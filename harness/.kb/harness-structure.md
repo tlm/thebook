@@ -160,9 +160,11 @@ context, each definition a single file.
 ## Model Selection
 
 `model-selection/` holds shared model pools grouped by broad capability.
-Each file describes its intended use and lists exact model references and
-variants in preference order. Skills link to the pools they use and accept
-caller overrides, so consumers load only the relevant lists.
+Each file describes its intended use and lists exact model references in
+preference order, with requested reasoning levels recorded separately.
+Consumers resolve both against the host's catalogue and invocation syntax.
+Skills link to the pools they use and accept caller overrides, so consumers
+load only the relevant lists.
 
 Pools own membership and ordering; skills own participant counts,
 selection rules, and fallback behaviour. Keep pool contents independent of
