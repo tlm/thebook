@@ -85,6 +85,34 @@ type TCPEndpoint struct {
     Port int
 }
 
+// UnixEndpoint is the path of a Unix domain socket.
+type UnixEndpoint struct {
+    Path string
+}
+
+// Validate checks that exactly one endpoint is given and that it is
+// complete.
+func (l Listener) Validate() error {
+    tcp, socket := l.TCPEndpoint.Given(), l.UnixEndpoint.Given()
+    if tcp && socket {
+        return errors.New("only one of a TCP and a Unix endpoint may be given")
+    }
+
+    if !tcp && !socket {
+        return errors.New("an endpoint must be given")
+    }
+
+    if !tcp {
+        return nil
+    }
+
+    err := l.TCPEndpoint.Validate()
+    if err != nil {
+        return fmt.Errorf("validating TCP endpoint: %w", err)
+    }
+    return nil
+}
+
 // Given reports whether any field of the endpoint was set.
 func (e TCPEndpoint) Given() bool {
     return e.Host != "" || e.Port != 0
@@ -98,33 +126,9 @@ func (e TCPEndpoint) Validate() error {
     return nil
 }
 
-// UnixEndpoint is the path of a Unix domain socket.
-type UnixEndpoint struct {
-    Path string
-}
-
 // Given reports whether the socket path was set.
 func (e UnixEndpoint) Given() bool {
     return e.Path != ""
-}
-
-// Validate checks that exactly one endpoint is given and that it is
-// complete.
-func (l Listener) Validate() error {
-    tcp, socket := l.TCPEndpoint.Given(), l.UnixEndpoint.Given()
-    switch {
-    case tcp && socket:
-        return errors.New("only one of a TCP and a Unix endpoint may be given")
-    case tcp:
-        if err := l.TCPEndpoint.Validate(); err != nil {
-            return fmt.Errorf("validating TCP endpoint: %w", err)
-        }
-        return nil
-    case socket:
-        return nil
-    default:
-        return errors.New("an endpoint must be given")
-    }
 }
 ```
 
