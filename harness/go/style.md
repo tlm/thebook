@@ -145,6 +145,22 @@ These rules apply to writing Go code.
 - Preserve the underlying error with `%w` when wrapping.
 - Errors describing invalid state or validation constraints may state
   the problem directly, e.g. "credentials file is empty".
+- An error reports the fault the function found, not the operation it
+  was performing or what it was performing it on. The caller adds those
+  when it wraps the error, so each layer says only what it knows. For
+  example:
+    ```go
+    // validatePerson reports the fault it found.
+    return fmt.Errorf(
+        "age %d not valid: must be between %d and %d",
+        age,
+        minAge,
+        maxAge,
+    )
+
+    // Its caller says what it was doing, and to which person.
+    return fmt.Errorf("validating person %q: %w", name, err)
+    ```
 
 ## File and Declaration Layout
 
