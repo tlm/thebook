@@ -161,7 +161,7 @@ or method, retaining responsibility for its done criteria.
   planning status with Delivery Execution.
 - For other kinds of work, select an applicable workflow or method using
   the task and project guidance. Record the selected route and resolve an
-  unclear route with the user. Load only the guidance needed for that work.
+  unclear route with the user. Load applicable guidance as that work needs it.
 - Follow the selected workflow's scope and stopping conditions. When it
   returns, verify its outputs are available and assess the result against
   the task's done criteria. Worktree preparation, context research, and an
