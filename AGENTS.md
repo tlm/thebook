@@ -13,6 +13,8 @@ IMPORTANT: Read the `.kb/agents.md` file.
   Consumer and contributor boundaries, entry-point roles, and publication.
 - [harness/documents/.kb/document-standards.md](harness/documents/.kb/document-standards.md) -
   Purpose, responsibilities, and maintenance of reusable document standards.
+- [harness/go/.kb/go-guidance.md](harness/go/.kb/go-guidance.md) -
+  Reasoning behind the Go guidance and its patterns.
 - [harness/skills/.kb/skill-design.md](harness/skills/.kb/skill-design.md) -
   Conventions for authoring skills: interaction formats, composition, and
   adapted material.

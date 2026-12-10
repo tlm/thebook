@@ -67,6 +67,19 @@ context; it is not a mandate to redesign unrelated code.
   component wiring. They complement, rather than replace, independently
   testable package contracts.
 
+## Types Built from Parts
+
+When some fields of a type are meaningful only together, or one group
+of fields excludes another, follow the
+[composed types pattern](patterns/composed-types.md). Signs that it
+applies:
+
+- Validation of the form "if this is set, that must be" or "this
+  cannot be used with that".
+- A kind or mode field, or a comment such as "only used when mode is
+  X", with fields that apply to some values only.
+- The same subset of fields passed together to several helpers.
+
 ## Error Contracts
 
 For fixed, project-owned failure conditions, follow the
