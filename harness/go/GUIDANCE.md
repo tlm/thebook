@@ -27,7 +27,6 @@ specific conflict briefly and ask for guidance.
 | [Style](style.md) | Writing or changing Go code | Conditional |
 | [Testing](testing.md) | Go tests or behaviour changes | Conditional |
 | [Documentation](documentation.md) | Writing Go doc comments, or adding or changing exported APIs | Conditional |
-| [Constant sentinel errors](patterns/constant-errors.md) | Defining or changing package-level sentinel errors and error contracts | Conditional |
 
 ## General
 
