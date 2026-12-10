@@ -4,6 +4,12 @@ These rules apply when writing or updating Go documentation and comments.
 
 - Always document exported constants, types, methods, variables, and
   functions.
+- Document an unexported package-level declaration when a reader could
+  not tell from its name and value what it means or why it has that
+  value, or when it controls important business logic. Say what it
+  governs and why it has that value. A limit such as `maxAttrs = 16`
+  says what it limits and where the limit comes from; a threshold that
+  decides behaviour says what changes when it is crossed.
 - Write a `doc.go` for each new package containing a short summary of the
   package's purpose. Update this summary when the package's purpose
   changes.

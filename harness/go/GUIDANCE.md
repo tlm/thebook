@@ -26,7 +26,7 @@ specific conflict briefly and ask for guidance.
 | [Design](design.md) | Designing, adding, changing, or reviewing Go packages, types, interfaces, function signatures, or error contracts | Conditional |
 | [Style](style.md) | Writing or changing Go code | Conditional |
 | [Testing](testing.md) | Go tests or behaviour changes | Conditional |
-| [Documentation](documentation.md) | Writing Go doc comments, or adding or changing exported APIs | Conditional |
+| [Documentation](documentation.md) | Writing Go doc comments, or adding or changing exported APIs or package-level declarations | Conditional |
 
 ## General
 
